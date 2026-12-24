@@ -1,0 +1,188 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss version="2.0">
+  <channel>
+    <title>Release notes from WebODM</title>
+    <link>https://github.com/WebODM/WebODM/releases</link>
+    <description>Release notes from WebODM</description>
+    <item>
+      <title>4.1.2</title>
+      <link>https://github.com/WebODM/WebODM/releases/tag/v4.1.2</link>
+      <description>## What's Changed * Adjust textured model progress bar ratio by @pierotofy in https://github.com/WebODM/WebODM/pull/2088 * Feat: cubic orthophoto tiling by @pierotofy in https://github.com/WebODM/WebODM/pull/2091 * Fix plant health tab for RN only orthos by @pierotofy in https…</description>
+      <pubDate>Tue, 22 Dec 2026 04:45:39 +0000</pubDate>
+    </item>
+    <item>
+      <title>4.1.1</title>
+      <link>https://github.com/WebODM/WebODM/releases/tag/v4.1.1</link>
+      <description>## What's Changed * Fix: undo/redo by @pierotofy in https://github.com/WebODM/WebODM/pull/2083 * Cleanup unused potree libs, remove jquery-ui by @pierotofy in https://github.com/WebODM/WebODM/pull/2084 * Feat: cache controls by @pierotofy in https://github.com/WebODM/WebODM/pu…</description>
+      <pubDate>Wed, 02 Dec 2026 19:40:31 +0000</pubDate>
+    </item>
+    <item>
+      <title>4.1.0</title>
+      <link>https://github.com/WebODM/WebODM/releases/tag/v4.1.0</link>
+      <description>## What's Changed * Feat: plugin locale support by @pierotofy in https://github.com/WebODM/WebODM/pull/2068 * Fix locale loading, add missing strings, fix restart required msg by @pierotofy in https://github.com/WebODM/WebODM/pull/2070 * Fix volume calculation plugin by @piero…</description>
+      <pubDate>Sat, 28 Nov 2026 19:24:27 +0000</pubDate>
+    </item>
+    <item>
+      <title>4.0.1</title>
+      <link>https://github.com/WebODM/WebODM/releases/tag/v4.0.1</link>
+      <description>## What's Changed * Tune down gunicorn logging by @pierotofy in https://github.com/WebODM/WebODM/pull/2052 * Apply task crop in Potree High Quality splat mode by @mluepkes in https://github.com/WebODM/WebODM/pull/2053 * Fix navbar logout link color by @pierotofy in https://git…</description>
+      <pubDate>Sun, 15 Nov 2026 03:31:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>4.0.0</title>
+      <link>https://github.com/WebODM/WebODM/releases/tag/v4.0.0</link>
+      <description>## What's Changed &gt; Biggest upgrade in years! 🥳 * Upgraded Django to latest LTS * Upgraded Postgres to 18 * Upgraded Redis to Valkey 9.1 * Upgraded to Python 3.14 * Upgraded docker images to Ubuntu 24.04 * Upgraded GDAL/PROJ/rasterio and other libs to latest versions * 30% fas…</description>
+      <pubDate>Wed, 04 Nov 2026 21:25:05 +0000</pubDate>
+    </item>
+    <item>
+      <title>3.3.2</title>
+      <link>https://github.com/WebODM/WebODM/releases/tag/v3.3.2</link>
+      <description>## What's Changed * Feat: add plugin presetDialogOptionsReady endpoint by @pierotofy in https://github.com/WebODM/WebODM/pull/2043 * Signed all Windows binaries **Full Changelog**: https://github.com/WebODM/WebODM/compare/v3.3.1...v3.3.2</description>
+      <pubDate>Thu, 29 Oct 2026 03:55:54 +0000</pubDate>
+    </item>
+    <item>
+      <title>3.3.1</title>
+      <link>https://github.com/WebODM/WebODM/releases/tag/v3.3.1</link>
+      <description>## What's Changed * Adjust histogram scale values to match RGB bands, fix min/max scan by @pierotofy in https://github.com/WebODM/WebODM/pull/2029 * Fix: error writing a dirty block from GDALRasterBand::IRasterIO by @pierotofy in https://github.com/WebODM/WebODM/pull/2030 * Fi…</description>
+      <pubDate>Sun, 18 Oct 2026 17:30:31 +0000</pubDate>
+    </item>
+    <item>
+      <title>3.3.0</title>
+      <link>https://github.com/WebODM/WebODM/releases/tag/v3.3.0</link>
+      <description>## What's Changed * Use shelx rather than deprecrated pipes for quote by @zadeviggers in https://github.com/WebODM/WebODM/pull/2002 * 3D type selector, snappier Potree menus by @pierotofy in https://github.com/WebODM/WebODM/pull/2005 * Add pull request template by @pierotofy i…</description>
+      <pubDate>Sat, 05 Sep 2026 18:17:33 +0000</pubDate>
+    </item>
+    <item>
+      <title>3.2.8</title>
+      <link>https://github.com/WebODM/WebODM/releases/tag/v3.2.8</link>
+      <description>## What's Changed * Feat: permanent overlays, DXF support by @pierotofy in https://github.com/WebODM/WebODM/pull/1998 * Add quotas command by @pierotofy in https://github.com/WebODM/WebODM/pull/2000 * Improve toaster link display by @pierotofy in https://github.com/WebODM/WebO…</description>
+      <pubDate>Wed, 12 Aug 2026 19:14:07 +0000</pubDate>
+    </item>
+    <item>
+      <title>3.2.7</title>
+      <link>https://github.com/WebODM/WebODM/releases/tag/v3.2.7</link>
+      <description>## What's Changed * HTTP 3 support by @pierotofy in https://github.com/WebODM/WebODM/pull/1982 * Add Task Manager plugin by @jodjo86 in https://github.com/WebODM/WebODM/pull/1983 * Update Task Manager plugin by @jodjo86 in https://github.com/WebODM/WebODM/pull/1984 * ODX 3.8.1…</description>
+      <pubDate>Sun, 19 Jul 2026 15:05:54 +0000</pubDate>
+    </item>
+    <item>
+      <title>3.2.6</title>
+      <link>https://github.com/WebODM/WebODM/releases/tag/v3.2.6</link>
+      <description>## What's Changed * Add concurrency group to GH actions by @pierotofy in https://github.com/WebODM/WebODM/pull/1967 * Fix Share to DroneDB silently doing nothing by @HeDo88TH in https://github.com/WebODM/WebODM/pull/1956 * Bump version, fix volume, exposes tile types in task m…</description>
+      <pubDate>Sun, 12 Jul 2026 05:19:11 +0000</pubDate>
+    </item>
+    <item>
+      <title>3.2.5</title>
+      <link>https://github.com/WebODM/WebODM/releases/tag/v3.2.5</link>
+      <description>## What's Changed * JOSM plugin title in url and in JOSM desktop (issue #1945) by @DMZimo in https://github.com/WebODM/WebODM/pull/1951 * Check that a task's owner can use a processing node by @pierotofy in https://github.com/WebODM/WebODM/pull/1962 * Set same-site: None cooki…</description>
+      <pubDate>Wed, 17 Jun 2026 19:43:14 +0000</pubDate>
+    </item>
+    <item>
+      <title>3.2.4</title>
+      <link>https://github.com/WebODM/WebODM/releases/tag/v3.2.4</link>
+      <description>## What's Changed * Reset basemaps command by @pierotofy in https://github.com/WebODM/WebODM/pull/1923 * Add memory stats on Windows by @pierotofy in https://github.com/WebODM/WebODM/pull/1924 * Prevent users from removing key settings by @pierotofy in https://github.com/WebOD…</description>
+      <pubDate>Sun, 24 May 2026 19:48:22 +0000</pubDate>
+    </item>
+    <item>
+      <title>3.2.3</title>
+      <link>https://github.com/WebODM/WebODM/releases/tag/v3.2.3</link>
+      <description>## What's Changed * Fix switch button with iframes by @pierotofy in https://github.com/WebODM/WebODM/pull/1903 * Upload stability improvements by @pierotofy in https://github.com/WebODM/WebODM/pull/1904 * Fix dropzone interval leak, serverTimeout range by @pierotofy in https:/…</description>
+      <pubDate>Fri, 08 May 2026 21:22:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>3.2.2</title>
+      <link>https://github.com/WebODM/WebODM/releases/tag/v3.2.2</link>
+      <description>## What's Changed * ODX reference changes by @pierotofy in https://github.com/WebODM/WebODM/pull/1887 * Add --node-dir to webodm.sh by @pierotofy in https://github.com/WebODM/WebODM/pull/1890 * Update altitude on camera switch by @pierotofy in https://github.com/WebODM/WebODM/…</description>
+      <pubDate>Sun, 26 Apr 2026 22:19:56 +0000</pubDate>
+    </item>
+    <item>
+      <title>v3.2.1</title>
+      <link>https://github.com/WebODM/WebODM/releases/tag/v3.2.1</link>
+      <description>## What's Changed * Fix import of .tiff files by @pierotofy in https://github.com/WebODM/WebODM/pull/1876 * Update to ODX 3.7.2 by @pierotofy in https://github.com/WebODM/WebODM/pull/1877 * Set predictable node hostname, remove broken Intel GPU references, fix media issues by …</description>
+      <pubDate>Wed, 15 Apr 2026 03:05:33 +0000</pubDate>
+    </item>
+    <item>
+      <title>3.2.0</title>
+      <link>https://github.com/WebODM/WebODM/releases/tag/v3.2.0</link>
+      <description>## What's Changed * We decoupled from OpenDroneMap! URL changes by @pierotofy in https://github.com/WebODM/WebODM/pull/1869 * Organization URL updates, policy updates by @pierotofy in https://github.com/WebODM/WebODM/pull/1871 * Fixed Windows video media support * NVIDIA RTX 5…</description>
+      <pubDate>Thu, 09 Apr 2026 02:04:12 +0000</pubDate>
+    </item>
+    <item>
+      <title>3.1.4</title>
+      <link>https://github.com/WebODM/WebODM/releases/tag/v3.1.4</link>
+      <description>## What's Changed * Fix Potree root tree checkboxes by @pierotofy in https://github.com/OpenDroneMap/WebODM/pull/1849 * Fix bash paths to allow usage on NixOS by @jrddunbr in https://github.com/OpenDroneMap/WebODM/pull/1854 * Handle imperial units in task view by @pierotofy in…</description>
+      <pubDate>Mon, 06 Apr 2026 00:33:24 +0000</pubDate>
+    </item>
+    <item>
+      <title>3.1.3</title>
+      <link>https://github.com/WebODM/WebODM/releases/tag/v3.1.3</link>
+      <description>## What's Changed * Add snapshot plugin by @pierotofy in https://github.com/OpenDroneMap/WebODM/pull/1836 * Add og tags on shareable views by @pierotofy in https://github.com/OpenDroneMap/WebODM/pull/1837 * formulas: add BGRNReP and RGBNReP as used by the Micasense Rededge-P b…</description>
+      <pubDate>Tue, 03 Mar 2026 19:50:40 +0000</pubDate>
+    </item>
+    <item>
+      <title>3.1.2</title>
+      <link>https://github.com/WebODM/WebODM/releases/tag/v3.1.2</link>
+      <description>## What's Changed * Improved DroneDB plugin by @HeDo88TH in https://github.com/OpenDroneMap/WebODM/pull/1801 * Preserve XMP metadata when resizing images, 16bit and 32bit resize support, multithreaded processing by @pierotofy in https://github.com/OpenDroneMap/WebODM/pull/1830…</description>
+      <pubDate>Fri, 13 Feb 2026 03:18:11 +0000</pubDate>
+    </item>
+    <item>
+      <title>3.1.1</title>
+      <link>https://github.com/WebODM/WebODM/releases/tag/v3.1.1</link>
+      <description>## What's Changed * Add extra environment debugging information in webodm.sh by @wloxyz in https://github.com/OpenDroneMap/WebODM/pull/1818 * Update GeoDeep by @pierotofy in https://github.com/OpenDroneMap/WebODM/pull/1821 * Show start processing with resize option when task c…</description>
+      <pubDate>Fri, 23 Jan 2026 04:50:12 +0000</pubDate>
+    </item>
+    <item>
+      <title>3.1.0</title>
+      <link>https://github.com/WebODM/WebODM/releases/tag/v3.1.0</link>
+      <description>## What's Changed * Export rasters and point clouds with custom PROJ by @pierotofy in https://github.com/OpenDroneMap/WebODM/pull/1812 * Add platform specific GLB rendering by @pierotofy in https://github.com/OpenDroneMap/WebODM/pull/1814 * Fix 3D button URL in map view with s…</description>
+      <pubDate>Tue, 30 Dec 2025 19:57:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>3.0.1</title>
+      <link>https://github.com/WebODM/WebODM/releases/tag/v3.0.1</link>
+      <description>## What's Changed * Update rasterio, remove rio-cogeo dependency, patch rio-tiler by @pierotofy in https://github.com/OpenDroneMap/WebODM/pull/1792 * Install rasterio 1.3.10.post1 on arm due to missing numpy rc dependency by @pierotofy in https://github.com/OpenDroneMap/WebODM…</description>
+      <pubDate>Tue, 23 Dec 2025 05:54:11 +0000</pubDate>
+    </item>
+    <item>
+      <title>3.0.0</title>
+      <link>https://github.com/WebODM/WebODM/releases/tag/v3.0.0</link>
+      <description>## What's Changed * Fix getArea() by @pierotofy in https://github.com/OpenDroneMap/WebODM/pull/1784 * Update node-odm image to stable version by @pierotofy in https://github.com/OpenDroneMap/WebODM/pull/1786 * Update eventlet to fix Windows compatibility issues by @sylveon in …</description>
+      <pubDate>Wed, 26 Nov 2025 07:05:04 +0000</pubDate>
+    </item>
+    <item>
+      <title>2.9.5</title>
+      <link>https://github.com/WebODM/WebODM/releases/tag/v2.9.5</link>
+      <description>## What's Changed * Add auto login setting by @pierotofy in https://github.com/OpenDroneMap/WebODM/pull/1766 * Plugins Developer Guide by @pierotofy in https://github.com/OpenDroneMap/WebODM/pull/1767 * Add some directories to dockerignore by @pierotofy in https://github.com/O…</description>
+      <pubDate>Wed, 12 Nov 2025 15:39:27 +0000</pubDate>
+    </item>
+    <item>
+      <title>2.9.4</title>
+      <link>https://github.com/WebODM/WebODM/releases/tag/v2.9.4</link>
+      <description>## What's Changed * Support for safe textured models by @pierotofy in https://github.com/OpenDroneMap/WebODM/pull/1745 * Drag &amp; Drop improvements, recursive folder drop support by @pierotofy in https://github.com/OpenDroneMap/WebODM/pull/1749 * Minor fixes in Units.js by @dokt…</description>
+      <pubDate>Mon, 13 Oct 2025 03:48:29 +0000</pubDate>
+    </item>
+    <item>
+      <title>2.9.1</title>
+      <link>https://github.com/WebODM/WebODM/releases/tag/v2.9.1</link>
+      <description>## What's Changed * Update formulas.py by @cvandenbergTrace in https://github.com/OpenDroneMap/WebODM/pull/1723 * Change parallel uploads 6 --&gt; 4 by @pierotofy in https://github.com/OpenDroneMap/WebODM/pull/1725 * Remove stars effect by @pierotofy in https://github.com/OpenDro…</description>
+      <pubDate>Sat, 13 Sep 2025 15:06:38 +0000</pubDate>
+    </item>
+    <item>
+      <title>2.9.0</title>
+      <link>https://github.com/WebODM/WebODM/releases/tag/v2.9.0</link>
+      <description>## What's Changed * Multistage Docker / Ubuntu 22.04 WIP by @dokterbob in https://github.com/OpenDroneMap/WebODM/pull/1672 * Utility script to run tests through Docker by @dokterbob in https://github.com/OpenDroneMap/WebODM/pull/1683 * Allow selectively testing (parts) front/b…</description>
+      <pubDate>Sun, 27 Jul 2025 03:10:46 +0000</pubDate>
+    </item>
+    <item>
+      <title>2.8.3</title>
+      <link>https://github.com/WebODM/WebODM/releases/tag/v2.8.3</link>
+      <description>## What's Changed * Improve console output management by @pierotofy in https://github.com/OpenDroneMap/WebODM/pull/1662 * Avoid locking users out of a map with an invalid crop by @pierotofy in https://github.com/OpenDroneMap/WebODM/pull/1664 * Configurable worker count. Closes…</description>
+      <pubDate>Mon, 19 May 2025 19:03:43 +0000</pubDate>
+    </item>
+    <item>
+      <title>2.8.1</title>
+      <link>https://github.com/WebODM/WebODM/releases/tag/v2.8.1</link>
+      <description>## What's Changed * Cleanup empty projects when quota = 0 by @pierotofy in https://github.com/OpenDroneMap/WebODM/pull/1648 * Orphaned project folders handling by @pierotofy in https://github.com/OpenDroneMap/WebODM/pull/1650 * Plugin enable/disable "fix" by @tenchirocom in ht…</description>
+      <pubDate>Mon, 28 Apr 2025 06:38:19 +0000</pubDate>
+    </item>
+  </channel>
+</rss>

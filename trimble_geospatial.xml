@@ -3,13 +3,27 @@
   <channel>
     <title>Trimble Geospatial</title>
     <link>https://geospatial.trimble.com/blog/geospatial/en-US</link>
-    <description>Flux de veille hybride généré automatiquement pour l'entité Trimble Geospatial.</description>
-    <pubDate>Thu, 24 Dec 2026 09:48:26 GMT</pubDate>
+    <description>Trimble Geospatial</description>
     <item>
-      <title>Analyse en cours d'ajustement structurel pour Trimble Geospatial</title>
-      <link>https://geospatial.trimble.com/blog/geospatial/en-US</link>
-      <description>Le script est en attente de synchronisation géométrique des classes de styles CSS.</description>
-      <pubDate>Thu, 24 Dec 2026 09:48:26 GMT</pubDate>
+      <title>The evolution of Trimble Connect</title>
+      <link>https://geospatial.trimble.com/blog/geospatial/en-US/article/the-evolution-of-trimble-connect</link>
+      <description>Discover how Trimble Connect acts as a center of gravity for construction, connecting field, design and office teams to reduc...</description>
+      <pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>TBC Does That: The ultimate collection for your survey workflows</title>
+      <link>https://geospatial.trimble.com/blog/geospatial/en-US/article/tbc-does-that-ultimate-collection-for-your-survey-workflows</link>
+      <pubDate>Thu, 10 Jul 2025 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>GPS 101: How GPS works</title>
+      <link>https://geospatial.trimble.com/blog/geospatial/en-US/article/gps-101-learn-how-gps-works</link>
+      <pubDate>Thu, 08 May 2025 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>From chaos to consistency: 4 ways to build data consistency with connected workflows</title>
+      <link>https://geospatial.trimble.com/blog/geospatial/en-US/article/4-ways-to-build-data-consistency-with-connected-workflows</link>
+      <pubDate>Tue, 09 Dec 2025 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

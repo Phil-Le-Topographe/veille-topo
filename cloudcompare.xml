@@ -1,0 +1,187 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss version="2.0">
+  <channel>
+    <title>Release notes from CloudCompare</title>
+    <link>https://github.com/CloudCompare/CloudCompare/releases</link>
+    <description>Release notes from CloudCompare</description>
+    <item>
+      <title>v2.14.0</title>
+      <link>https://github.com/CloudCompare/CloudCompare/releases/tag/v2.14.0</link>
+      <description>v2.14.0 (Zaporijia) ---------------------- New features: - New I/O filter: dotBIM (.bim) - to load dotBIM meshes (https://dotbim.net/) - import only; each 'element' is loaded as its own mesh, with its rotation and translation applied - Edit &gt; Polyline &gt; Extrude - vertical extr…</description>
+      <pubDate>Sun, 13 Dec 2026 18:22:14 +0000</pubDate>
+    </item>
+    <item>
+      <title>v2.14.beta4</title>
+      <link>https://github.com/CloudCompare/CloudCompare/releases/tag/v2.14.beta4</link>
+      <description>Early beta release ## What's Changed * Correct macOS package build by @rjanvier in https://github.com/CloudCompare/CloudCompare/pull/2521 * Options to use an installed ShapeLib and libE57Format by @Tobias-Fischer in https://github.com/CloudCompare/CloudCompare/pull/2499 * macO…</description>
+      <pubDate>Mon, 23 Nov 2026 22:32:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>v2.14.beta3</title>
+      <link>https://github.com/CloudCompare/CloudCompare/releases/tag/v2.14.beta3</link>
+      <description>Early beta. ## What's Changed * qCC: Uniformize includes order. by @rjanvier in https://github.com/CloudCompare/CloudCompare/pull/2458 * Use angled includes for Ui by @rjanvier in https://github.com/CloudCompare/CloudCompare/pull/2459 * qCC: Missing lints by @rjanvier in https…</description>
+      <pubDate>Tue, 03 Nov 2026 07:12:16 +0000</pubDate>
+    </item>
+    <item>
+      <title>v2.14.beta2</title>
+      <link>https://github.com/CloudCompare/CloudCompare/releases/tag/v2.14.beta2</link>
+      <description>Early beta. Fix an issue with 3DMouse and LOD and re-enable sub mesh handling in the render.</description>
+      <pubDate>Wed, 07 Oct 2026 14:40:52 +0000</pubDate>
+    </item>
+    <item>
+      <title>v2.14.beta1</title>
+      <link>https://github.com/CloudCompare/CloudCompare/releases/tag/v2.14.beta</link>
+      <description>v2.14 early beta</description>
+      <pubDate>Mon, 28 Sep 2026 11:16:02 +0000</pubDate>
+    </item>
+    <item>
+      <title>v2.13.2</title>
+      <link>https://github.com/CloudCompare/CloudCompare/releases/tag/v2.13.2</link>
+      <description>Improvements: - substantial improvement of the cloud merge operation (thanks to Thomas Watson) - symbolic link files (or shortcut or alias) should now be properly handled - command line: - increase the timestamp resolution of the registration matrix filename and best fit plane…</description>
+      <pubDate>Thu, 11 Jul 2024 09:43:07 +0000</pubDate>
+    </item>
+    <item>
+      <title>v2.13.1</title>
+      <link>https://github.com/CloudCompare/CloudCompare/releases/tag/v2.13.1</link>
+      <description>v2.13.1 (Kharkiv) - (03/20/2024) Improvements: - the Facets plugin will now retain the Global Shift information when extracting facets, and the 'Global center' will also be exported when exporting facets info to CSV or SHP files - the Compass plugin will now warn the user if a…</description>
+      <pubDate>Wed, 20 Mar 2024 21:50:40 +0000</pubDate>
+    </item>
+    <item>
+      <title>v2.13.0</title>
+      <link>https://github.com/CloudCompare/CloudCompare/releases/tag/v2.13</link>
+      <description>v2.13.0 (Kharkiv) - (02/14/2024) ---------------------- - New features: - New menu entry: Save project - File &gt; Save project (or CTRL+SHIFT+S) - Saves all entities in the DB as a bin file - Tools &gt; Fit &gt; circle - fits a 2D circle on a 3D point cloud (thanks to https://github.c…</description>
+      <pubDate>Wed, 14 Feb 2024 20:34:32 +0000</pubDate>
+    </item>
+    <item>
+      <title>v2.13.alpha.230227</title>
+      <link>https://github.com/CloudCompare/CloudCompare/releases/tag/v2.13.alpha.230227</link>
+      <pubDate>Mon, 27 Feb 2023 08:33:38 +0000</pubDate>
+    </item>
+    <item>
+      <title>v2.12.4 (Kyiv)</title>
+      <link>https://github.com/CloudCompare/CloudCompare/releases/tag/v2.12.4</link>
+      <description>v2.12.4 (Kyiv) - (14/07/2022) ---------------------- - Bug fixes: - CloudCompare 2.12.X (X&lt;4) could miss some triangles when computing the Cloud-to-Mesh distances (resulting in slightly overestimated distances) - CloudCompare would still apply the Global Shift even though it w…</description>
+      <pubDate>Thu, 14 Jul 2022 22:15:07 +0000</pubDate>
+    </item>
+    <item>
+      <title>v2.12.3 (Kyiv)</title>
+      <link>https://github.com/CloudCompare/CloudCompare/releases/tag/v2.12.3</link>
+      <description>Bug fixes: - CloudCompare would still apply the Global Shift even though it was rejected by the user (which is a bad idea ;). But the entity Global Shift would then be (0, 0, 0), resulting in the loss of the original coordinate system. - the scale in the lower-right part of th…</description>
+      <pubDate>Mon, 13 Jun 2022 22:07:24 +0000</pubDate>
+    </item>
+    <item>
+      <title>v2.12.2</title>
+      <link>https://github.com/CloudCompare/CloudCompare/releases/tag/v2.12.2</link>
+      <description>v2.12.2 (Kyiv) - (23/05/2022) ---------------------- - Improvements: - CSF plugin: - 'Cloth resolution' and 'Classification threshold' input precision has been increased from 0.1 to 0.001 - Bug fixes: - The LAS PDAL filter could fail to save additional fields with space charac…</description>
+      <pubDate>Mon, 23 May 2022 17:04:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>v2.12.1 (Kyiv)</title>
+      <link>https://github.com/CloudCompare/CloudCompare/releases/tag/v2.12.1</link>
+      <description>- Improvements - ICP registration: - new option to prevent all rotations in the 'Research' tab ('None' option of the Rotation combo-box), to be consistent with the command line version - Rasterize tool: - the number of grid cells is now displayed (next to the grid size) - the …</description>
+      <pubDate>Sat, 07 May 2022 12:53:52 +0000</pubDate>
+    </item>
+    <item>
+      <title>v2.12.0 (Kyiv)</title>
+      <link>https://github.com/CloudCompare/CloudCompare/releases/tag/v2.12.0</link>
+      <description>- New tools: - Menu 'Edit &gt; Cloud' - 'Edit &gt; Cloud &gt; Create single point cloud': to create a cloud with a single point (set by the user) - 'Edit &gt; Cloud &gt; Paste from clipboard' (shortcut: CTRL+P): to create a cloud from ASCII/text data stored in the clipboard - Menu 'Edit &gt; Sc…</description>
+      <pubDate>Thu, 31 Mar 2022 21:56:25 +0000</pubDate>
+    </item>
+    <item>
+      <title>v2.11.3 (Anoia)</title>
+      <link>https://github.com/CloudCompare/CloudCompare/releases/tag/v2.11.3</link>
+      <description>Bug fix: - when used with only 3 points (pairs), the Align tool could produce a wrong registration matrix</description>
+      <pubDate>Wed, 28 Oct 2020 17:53:11 +0000</pubDate>
+    </item>
+    <item>
+      <title>v2.11.2 (Anoia)</title>
+      <link>https://github.com/CloudCompare/CloudCompare/releases/tag/v2.11.2</link>
+      <description>v2.11.2 (Anoia) - 30/08/2020 ---------------------- - Bug fixes: - command line: the LAST keyword was consistently badly managed (for -SF_OP and -ICP) - the new 'Edit &gt; Colors &gt; From Scalar Fields' tool could crash due to a non initialized variable - PV files could not be load…</description>
+      <pubDate>Sun, 30 Aug 2020 12:23:21 +0000</pubDate>
+    </item>
+    <item>
+      <title>v2.11.1 (Anoia)</title>
+      <link>https://github.com/CloudCompare/CloudCompare/releases/tag/v2.11.1</link>
+      <description>v2.11.1 (Anoia) - 29/07/2020 ---------------------- - Bug fixes: - [macOS] Fix determination of command line use so opening a file in the GUI using the command line works (#1296). - E57, Bundler: when trying to apply a Global Shift translation on load without 'preserving' the …</description>
+      <pubDate>Wed, 29 Jul 2020 21:55:39 +0000</pubDate>
+    </item>
+    <item>
+      <title>v2.11.0 (Anoia)</title>
+      <link>https://github.com/CloudCompare/CloudCompare/releases/tag/v2.11.0</link>
+      <description>- New features - 3 methods to quickly change the coordinate system of one or several entities - Tools &gt; Registration &gt; Move bounding-box center to origin - Tools &gt; Registration &gt; Move bounding-box min corner to origin - Tools &gt; Registration &gt; Move bounding-box max corner to or…</description>
+      <pubDate>Mon, 15 Jun 2020 19:57:34 +0000</pubDate>
+    </item>
+    <item>
+      <title>v2.10.3 (Zephyrus)</title>
+      <link>https://github.com/CloudCompare/CloudCompare/releases/tag/v2.10.3</link>
+      <description>- Enhancements - Speed up the Fit Sphere tool and point picking in the Registration Align (point pairs picking) tool - Translation: - new (argentinian) Spanish translation - updated Russian translation - Bug fixes - Command line: - the 'EXTRACT_VERTICES' option was actually de…</description>
+      <pubDate>Thu, 13 Jun 2019 21:23:25 +0000</pubDate>
+    </item>
+    <item>
+      <title>Version 2.10.2</title>
+      <link>https://github.com/CloudCompare/CloudCompare/releases/tag/v2.10.2</link>
+      <description>v2.10.2 (Zephyrus) - 24/02/2019 ---------------------- - Bug fixes - Rasterize tool: - interpolating empty cells with the 'resample input cloud' option enabled would make CC crash - change layout so it works better on lower-resolution monitors - Command line: - the 'EXTRACT_VE…</description>
+      <pubDate>Sun, 24 Feb 2019 17:50:33 +0000</pubDate>
+    </item>
+    <item>
+      <title>Version 2.10.1</title>
+      <link>https://github.com/CloudCompare/CloudCompare/releases/tag/v2.10.1</link>
+      <description>v2.10.1 (Zephyrus) - 01/16/2019 ---------------------- - Bug fixes: - writing E57 files was broken - an exception was being thrown when you close CC after saving an ASCII file (#834)</description>
+      <pubDate>Wed, 16 Jan 2019 21:39:07 +0000</pubDate>
+    </item>
+    <item>
+      <title>Version 2.10</title>
+      <link>https://github.com/CloudCompare/CloudCompare/releases/tag/v2.10</link>
+      <description>v2.10 (Zephyrus) - new features: * Edit &gt; Polyline &gt; Sample points - to regularly samples points on one or several polylines * New set of geometrical features to compute on clouds: - Tools &gt; Other &gt; Compute geometric features - features are all based on locally computed eigen …</description>
+      <pubDate>Sun, 06 Jan 2019 23:03:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>Version 2.9.1</title>
+      <link>https://github.com/CloudCompare/CloudCompare/releases/tag/v2.9.1</link>
+      <description>v2.9.1 - 11/03/2017 ---------------------- - enhancements: * Primitive factory - sphere center can now be set before its creation (either manually, or via the clipboard if the string is 'x y z') - Bug fixes: * DXF export was broken (styles table was not properly declared) * PL…</description>
+      <pubDate>Fri, 03 Nov 2017 12:07:39 +0000</pubDate>
+    </item>
+    <item>
+      <title>Version 2.9.0</title>
+      <link>https://github.com/CloudCompare/CloudCompare/releases/tag/v2.9.0</link>
+      <description>v2.9 - 10/26/2017 ---------------------- - New features: * New plugin: qCompass - structural geology toolbox for the interpretation and analysis of virtual outcrop models (by Sam Thiele) - see http://www.cloudcompare.org/doc/wiki/index.php?title=Compass_(plugin) * 3D view pivo…</description>
+      <pubDate>Wed, 25 Oct 2017 22:26:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>Version 2.8.1</title>
+      <link>https://github.com/CloudCompare/CloudCompare/releases/tag/v2.8.1</link>
+      <description>- Bug fixes: - LAS I/O filter: if the points of a LAS file were not saved in increasing GPS time order, the corresponding 'Time' scalar field could be rejected later at export time - A visible 2D label with the 'show 2D label' option disabled could break the picking process - …</description>
+      <pubDate>Thu, 16 Feb 2017 14:20:03 +0000</pubDate>
+    </item>
+    <item>
+      <title>Version 2.8.0 "Hogfather"</title>
+      <link>https://github.com/CloudCompare/CloudCompare/releases/tag/v2.8.0</link>
+      <description>- New features: - New plugin: qBroom (Virtual Broom) [Windows, macOS] - smart and interactive selection of points on a surface (globally flat, e.g. like a road ;) - selection of the points inside the 'broom', above, below or both - option to invert the selection - automation m…</description>
+      <pubDate>Sat, 17 Dec 2016 22:57:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>Version 2.7.0</title>
+      <link>https://github.com/CloudCompare/CloudCompare/releases/tag/v2.7.0</link>
+      <description>v2.7.0 - 04/23/2016 - New features: - Polyline tracing/picking tool: - accessible via a dedicated icon in the main tool bar ('Trace a polyline by point picking') - allows to pick points on all the visible clouds in the active 3D view to define one or more 3D polylines - allows…</description>
+      <pubDate>Sat, 23 Apr 2016 15:09:33 +0000</pubDate>
+    </item>
+    <item>
+      <title>Version 2.6.3.1</title>
+      <link>https://github.com/CloudCompare/CloudCompare/releases/tag/v2.6.3.1</link>
+      <description>This is a pre-release for systems that don't support Qt 5 or C++x11. The next release (2.7.0) will come out soon but will only compile with Qt 5.4 and later.</description>
+      <pubDate>Thu, 17 Mar 2016 21:06:06 +0000</pubDate>
+    </item>
+    <item>
+      <title>Version 2.6.2</title>
+      <link>https://github.com/CloudCompare/CloudCompare/releases/tag/v2.6.2</link>
+      <description>New features: New option in the context menu of the DB tree (right click on an item) - 'Select children by type and/or name' - to select items either by type and/or by name New shortcuts: - Zoom in (+) -Zoom out (=) New 'stereo' mode for anaglyph-like rendering -to be used wit…</description>
+      <pubDate>Mon, 18 Jan 2016 15:43:23 +0000</pubDate>
+    </item>
+    <item>
+      <title>Version 2.6.1</title>
+      <link>https://github.com/CloudCompare/CloudCompare/releases/tag/v2.6.1</link>
+      <description>v2.6.1 02/20/2015 - New features: - Level Tool - accessible via 'Tools &gt; Level' or via the left toolbar - let the user pick three points (typically on the floor) so as to make the selected entity level (the selected entity can be a cloud, a mesh or even a group of entities) - …</description>
+      <pubDate>Sat, 21 Feb 2015 10:10:09 +0000</pubDate>
+    </item>
+  </channel>
+</rss>

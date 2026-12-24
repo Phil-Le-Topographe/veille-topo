@@ -23,7 +23,7 @@ jobs:
       - name: Installation des modules d'analyse réseau
         run: |
           python -m pip install --upgrade pip
-          pip install requests beautifulsoup4
+          pip install -r requirements.txt
 
       - name: Exécution du script d'ingénierie documentaire
         run: python scraper.py
@@ -32,7 +32,7 @@ jobs:
         run: |
           git config --global user.name "Automate Veille Topo"
           git config --global user.email "automate-veille@github.com"
-          git add *.xml
+          git add *.xml veille.json
           # Vérification de sécurité : n'effectue un commit que si des changements de textes ont eu lieu
           git diff-index --quiet HEAD || git commit -m "🔄 MàJ automatique des flux scrapés (Moteur Automate)"
           git push

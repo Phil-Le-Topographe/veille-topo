@@ -3,13 +3,18 @@
   <channel>
     <title>IGN Kiosque</title>
     <link>https://www.ign.fr/institut/kiosque</link>
-    <description>Flux de veille hybride généré automatiquement pour l'entité IGN Kiosque.</description>
-    <pubDate>Thu, 24 Dec 2026 09:48:21 GMT</pubDate>
+    <description>IGN Kiosque</description>
     <item>
-      <title>La lettre IGN Actu Loisirs</title>
-      <link>https://www.ign.fr/</link>
-      <description>IGN Mag est le magazine bimédia de l'institut. Accessible en ligne et dans une édition papier diffusée trois fois par an, IGN Mag vous apporte un éclairage sur le monde de l'information géographique et forestière et ses enjeux.</description>
-      <pubDate>Thu, 24 Dec 2026 09:48:21 GMT</pubDate>
+      <title>Feuilleter le dernier numéro d'IGN Mag</title>
+      <link>https://www.calameo.com/read/00118858230f720ca7379</link>
+    </item>
+    <item>
+      <title>Consulter le rapport d'activité 2025</title>
+      <link>https://www.calameo.com/read/0011885825663dedfcf1e</link>
+    </item>
+    <item>
+      <title>Consulter le mémento 2025</title>
+      <link>https://www.calameo.com/read/0011885827c418636cbd4</link>
     </item>
   </channel>
 </rss>

@@ -1,15 +1,58 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0">
+<rss xmlns:dc="http://purl.org/dc/elements/1.1/" version="2.0">
   <channel>
     <title>Leica Geosystems</title>
     <link>https://leica-geosystems.com/fr-fr/about-us/news-room/news-overview</link>
-    <description>Flux de veille hybride généré automatiquement pour l'entité Leica Geosystems.</description>
-    <pubDate>Thu, 24 Dec 2026 09:48:24 GMT</pubDate>
+    <description>Leica Geosystems</description>
     <item>
-      <title>Analyse en cours d'ajustement structurel pour Leica Geosystems</title>
-      <link>https://leica-geosystems.com/fr-fr/about-us/news-room/news-overview</link>
-      <description>Le script est en attente de synchronisation géométrique des classes de styles CSS.</description>
-      <pubDate>Thu, 24 Dec 2026 09:48:24 GMT</pubDate>
+      <title>Hyundai Construction Equipment et Leica Geosystems étendent leur offre de guidage d’engin 3D à la gamme de bulldozers HD130A</title>
+      <link>https://leica-geosystems.com/fr-fr/about-us/news-room/news-overview/2026/07/hyundai-construction-equipment-leica-geosystems-hd130a-dozers-3d-machine-control</link>
+      <dc:date>2026-07-07</dc:date>
+    </item>
+    <item>
+      <title>Leica Geosystems lance la gamme Leica RTC Series – une nouvelle génération de scanners laser terrestres</title>
+      <link>https://leica-geosystems.com/fr-fr/about-us/news-room/news-overview/2026/06/new-leica-rtc-laser-scanner-series</link>
+      <dc:date>2026-06-09</dc:date>
+    </item>
+    <item>
+      <title>Vols de matériel topographique : un fléau grandissant, une réponse collective</title>
+      <link>https://leica-geosystems.com/fr-fr/about-us/news-room/news-overview/2025/12/protect-topo-solution-lutte-vol-appareils-topographiques</link>
+      <dc:date>2025-12-19</dc:date>
+    </item>
+    <item>
+      <title>Develon et Leica Geosystems élargissent l’accès au guidage3D à toutes les pelles sur chenilles de la série 9</title>
+      <link>https://leica-geosystems.com/fr-fr/about-us/news-room/news-overview/2025/10/develon-leica-3d-control-9-series-excavators</link>
+      <dc:date>2025-11-03</dc:date>
+    </item>
+    <item>
+      <title>Annonce de la première station totale robotisée boostée par l'intelligence artificielle la Leica TS20 : Élever la productivité quotidienne, même dans les conditions les plus difficiles</title>
+      <link>https://leica-geosystems.com/fr-fr/about-us/news-room/news-overview/2025/10/new-leica-ts20-robotic-total-station</link>
+      <dc:date>2025-10-02</dc:date>
+    </item>
+    <item>
+      <title>Leica DS4000 aide à révéler des équipements souterrains auparavant indétectables</title>
+      <link>https://leica-geosystems.com/fr-fr/about-us/news-room/news-overview/2025/06/leica-ds4000-helps-reveal-previously-undetectable-underground-utility-assets</link>
+      <dc:date>2025-06-27</dc:date>
+    </item>
+    <item>
+      <title>Le nouveau Leica Pegasus TRK300 ouvre la cartographie mobile avancée à un plus large éventail d'utilisateurs.</title>
+      <link>https://leica-geosystems.com/fr-fr/about-us/news-room/news-overview/2025/05/new-leica-pegasus-trk300-opens-up-advanced-mobile-mapping-to-wider-range-of-users</link>
+      <dc:date>2025-05-20</dc:date>
+    </item>
+    <item>
+      <title>Hyundai Construction Equipment et Leica Geosystems lancent un système de guidage 3D pour pelles</title>
+      <link>https://leica-geosystems.com/fr-fr/about-us/news-room/news-overview/2025/04/hyundai-construction-equipment-and-leica-geosystems-are-introducing-3d-machine-guidance-system</link>
+      <dc:date>2025-04-10</dc:date>
+    </item>
+    <item>
+      <title>LiuGong et Leica Geosystems s’associent pour la commercialisation d’un pré-équipement de guidage d’engins 3D intégré destiné aux pelles hydrauliques</title>
+      <link>https://leica-geosystems.com/fr-fr/about-us/news-room/news-overview/2025/04/liugong-leica-geosystems-partner-release-3d-machine-control-ready-kit-for-excavators</link>
+      <dc:date>2025-04-09</dc:date>
+    </item>
+    <item>
+      <title>Develon et Leica Geosystems lancent un système de guidage 3D intégré pour pelles</title>
+      <link>https://leica-geosystems.com/fr-fr/about-us/news-room/news-overview/2025/04/develon-leica-geosystems-launch-seamlessly-integrated-3d-machine-guidance-system-for-excavators</link>
+      <dc:date>2025-04-08</dc:date>
     </item>
   </channel>
 </rss>

@@ -1,52 +1,55 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <opml version="1.0">
   <head>
     <title>Feeds - Configuration Veille Topo</title>
   </head>
   <body>
-    <outline text="EU Agency for the Space Programme" title="EU Agency for the Space Programme" type="rss" xmlUrl="https://www.euspa.europa.eu/rss.xml" htmlUrl="https://www.euspa.europa.eu/"/>
-    <outline text="InfoTerre" title="InfoTerre" type="rss" xmlUrl="https://infoterre.brgm.fr/flux-rss" htmlUrl="https://infoterre.brgm.fr/flux-rss"/>
-    <outline text="Agisoft PhotoScan" title="Agisoft PhotoScan" type="rss" xmlUrl="https://www.agisoft.com/forum/index.php?type=rss;action=.xml" htmlUrl="https://www.agisoft.com/forum/index.php"/>
-    <outline text="Institut de Physique du Globe de Paris" title="Institut de Physique du Globe de Paris" type="rss" xmlUrl="https://www.ipgp.fr/feed/" htmlUrl="https://www.ipgp.fr/"/>
-    <outline text="Copernicus" title="Copernicus" type="rss" xmlUrl="https://www.copernicus.eu/en/rss.xml" htmlUrl="https://www.copernicus.eu/en"/>
-    <outline text="Theia" title="Theia" type="rss" xmlUrl="https://www.theia-land.fr/feed/" htmlUrl="https://www.theia-land.fr/"/>
-    <outline text="Release notes from WebODM" title="Release notes from WebODM" type="rss" xmlUrl="https://github.com/OpenDroneMap/WebODM/releases.atom" htmlUrl="https://github.com/WebODM/WebODM/releases"/>
-    <outline text="DRONELIFE" title="DRONELIFE" type="rss" xmlUrl="https://dronelife.com/feed/" htmlUrl="https://dronelife.com"/>
-    <outline text="Release notes from CloudCompare" title="Release notes from CloudCompare" type="rss" xmlUrl="https://github.com/CloudCompare/CloudCompare/releases.atom" htmlUrl="https://github.com/CloudCompare/CloudCompare/releases"/>
-    <outline text="LiDAR News" title="LiDAR News" type="rss" xmlUrl="https://lidarnews.com/feed/" htmlUrl="https://lidarnews.com/"/>
-    <outline text="Geospatial World" title="Geospatial World" type="rss" xmlUrl="https://www.geospatialworld.net/feed/" htmlUrl="https://www.geospatialworld.net/"/>
-    <outline text="News - GIM International" title="News - GIM International" type="rss" xmlUrl="https://www.gim-international.com/content/rss/news" htmlUrl="https://www.gim-international.com/content/rss/news"/>
-    <outline text="GPS World" title="GPS World" type="rss" xmlUrl="https://www.gpsworld.com/feed/" htmlUrl="https://gpsworld.com/"/>
-    <outline text="arcOrama" title="arcOrama" type="rss" xmlUrl="https://www.arcorama.fr/feeds/posts/default" htmlUrl="https://www.arcorama.fr/"/>
-    <outline text="QGIS.org blog" title="QGIS.org blog" type="rss" xmlUrl="https://blog.qgis.org/feed/" htmlUrl="https://blog.qgis.org/"/>
-    <outline text="Epos-France" title="Epos-France" type="rss" xmlUrl="https://www.epos-france.fr/feed/" htmlUrl="https://www.epos-france.fr/"/>
-    <outline text="Cerema - Actualité" title="Cerema - Actualité" type="rss" xmlUrl="https://www.cerema.fr/rss/news/feed" htmlUrl="https://www.cerema.fr/fr"/>
-    <outline text="ESA France" title="ESA France" type="rss" xmlUrl="https://www.esa.int/rss/France.xml" htmlUrl="https://www.esa.int/ESA_in_your_country/France"/>
-    <outline text="EASA Press Releases" title="EASA Press Releases" type="rss" xmlUrl="https://www.easa.europa.eu/newsroom-and-events/press-releases/feed.xml" htmlUrl="https://www.easa.europa.eu/newsroom-and-events/press-releases"/>
-    <outline text="NASA" title="NASA" type="rss" xmlUrl="https://www.nasa.gov/news-release/feed/" htmlUrl="https://www.nasa.gov/"/>
-    <outline text="Collège de France - Google Actualités" title="Collège de France - Google Actualités" type="rss" xmlUrl="https://news.google.com/rss/search?q=Coll%C3%A8ge+de+France&amp;hl=fr&amp;gl=FR&amp;ceid=FR:fr" htmlUrl="https://news.google.com/search?q=Coll%C3%A8ge+de+France"/>
-    <outline text="Ministère de la Transition écologique" title="Ministère de la Transition écologique" type="rss" xmlUrl="https://www.ecologie.gouv.fr/rss-actualites.xml" htmlUrl="https://www.ecologie.gouv.fr/"/>
-    <outline text="Flux RSS des actualités IGN" title="Flux RSS des actualités IGN" type="rss" xmlUrl="https://www.ign.fr/actualites/rss.xml" htmlUrl="https://www.ign.fr/"/>
-    <outline text="CNIG - Actualités" title="CNIG - Actualités" type="rss" xmlUrl="https://cnig.gouv.fr/spip.php?page=backend&amp;id_rubrique=1" htmlUrl="https://cnig.gouv.fr/"/>
-    <outline text="Theia Land" title="Theia Land" type="rss" xmlUrl="theia_land.xml" htmlUrl="https://www.theia-land.fr/actualites/"/>
-    <outline text="IGN Kiosque" title="IGN Kiosque" type="rss" xmlUrl="ign_kiosque.xml" htmlUrl="https://www.ign.fr/institut/kiosque"/>
-    <outline text="Theia Land" title="Theia Land" type="rss" xmlUrl="theia_land.xml" htmlUrl="https://www.theia-land.fr/actualites/"/>
-    <outline text="IGN Kiosque" title="IGN Kiosque" type="rss" xmlUrl="ign_kiosque.xml" htmlUrl="https://www.ign.fr/institut/kiosque"/>
-    <outline text="Afigeo" title="Afigeo" type="rss" xmlUrl="afigeo.xml" htmlUrl="https://www.afigeo.asso.fr/actualites/"/>
-    <outline text="Leica Geosystems" title="Leica Geosystems" type="rss" xmlUrl="leica_geosystems.xml" htmlUrl="https://leica-geosystems.com/fr-fr/about-us/news-room/news-overview"/>
-    <outline text="Trimble Geospatial" title="Trimble Geospatial" type="rss" xmlUrl="trimble_geospatial.xml" htmlUrl="https://geospatial.trimble.com/blog/geospatial/en-US"/>
-    <outline text="Topcon Positioning" title="Topcon Positioning" type="rss" xmlUrl="topcon_positioning.xml" htmlUrl="https://www.topconpositioning.com/solutions/infrastructure/surveying?product=&amp;_page=1"/>
-    <outline text="Réseau Orphéon" title="Réseau Orphéon" type="rss" xmlUrl="reseau_orpheon.xml" htmlUrl="https://reseau-orpheon.fr/News/ipgorph"/>
-    <outline text="Réseau Teria" title="Réseau Teria" type="rss" xmlUrl="reseau_teria.xml" htmlUrl="https://www.reseau-teria.com/"/>
-    <outline text="EUSPA Pressroom" title="EUSPA Pressroom" type="rss" xmlUrl="euspa_pressroom.xml" htmlUrl="https://www.euspa.europa.eu/pressroom"/>
-    <outline text="Expertises Territoires" title="Expertises Territoires" type="rss" xmlUrl="expertises_territoires.xml" htmlUrl="https://www.expertises-territoires.fr/"/>
-    <outline text="PréventionBTP" title="PréventionBTP" type="rss" xmlUrl="preventionbtp.xml" htmlUrl="https://www.preventionbtp.fr/actualites"/>
-    <outline text="INRAP" title="INRAP" type="rss" xmlUrl="inrap.xml" htmlUrl="https://www.inrap.fr/actualites/recherche"/>
-    <outline text="Ordre des Géomètres-Experts" title="Ordre des Géomètres-Experts" type="rss" xmlUrl="ordre_des_géomètres-experts.xml" htmlUrl="https://www.geometre-expert.fr/actus-infos/"/>
-    <outline text="Techniques de l'Ingénieur" title="Techniques de l'Ingénieur" type="rss" xmlUrl="techniques_de_l_ingénieur.xml" htmlUrl="https://www.techniques-ingenieur.fr/actualite/"/>
-    <outline text="Helicomicro" title="Helicomicro" type="rss" xmlUrl="https://www.helicomicro.com/feed/" htmlUrl="https://www.helicomicro.com/news/"/>
-    <outline text="Observatoire national DT DICT" title="Observatoire national DT DICT" type="rss" xmlUrl="https://rss.app/feeds/Qp0A1WnjbPQ8YJJk.xml" htmlUrl="https://www.observatoire-national-dt-dict.fr/actualites/"/>
-    <outline text="OpenStreetMap" title="OpenStreetMap" type="rss" xmlUrl="https://rss.app/feeds/qB2eV3tDU38oKAGT.xml" htmlUrl="https://www.openstreetmap.fr/actualites/"/>
-    <outline text="INRAP" title="INRAP" type="rss" xmlUrl="https://www.inrap.fr/rss.xml" htmlUrl="https://www.inrap.fr/actualites/recherche"/>
+    <outline text="EU Agency for the Space Programme" title="EU Agency for the Space Programme" type="rss" xmlUrl="https://www.euspa.europa.eu/rss.xml" htmlUrl="https://www.euspa.europa.eu/" category="gnss" />
+    <outline text="InfoTerre" title="InfoTerre" type="rss" xmlUrl="https://infoterre.brgm.fr/flux-rss" htmlUrl="https://infoterre.brgm.fr/flux-rss" category="geodesie" />
+    <outline text="Agisoft PhotoScan" title="Agisoft PhotoScan" type="rss" xmlUrl="https://www.agisoft.com/forum/index.php?type=rss;action=.xml" htmlUrl="https://www.agisoft.com/forum/index.php" category="materiel" />
+    <outline text="Institut de Physique du Globe de Paris" title="Institut de Physique du Globe de Paris" type="rss" xmlUrl="https://www.ipgp.fr/feed/" htmlUrl="https://www.ipgp.fr/" category="geodesie" />
+    <outline text="Copernicus" title="Copernicus" type="rss" xmlUrl="https://www.copernicus.eu/en/rss.xml" htmlUrl="https://www.copernicus.eu/en" category="gnss" />
+    <outline text="Theia" title="Theia" type="rss" xmlUrl="https://www.theia-land.fr/feed/" htmlUrl="https://www.theia-land.fr/" category="dd" />
+    <outline text="Release notes from WebODM" title="Release notes from WebODM" type="rss" xmlUrl="webodm.xml" htmlUrl="https://github.com/WebODM/WebODM/releases" category="drone" />
+    <outline text="DRONELIFE" title="DRONELIFE" type="rss" xmlUrl="https://dronelife.com/feed/" htmlUrl="https://dronelife.com" category="drone" />
+    <outline text="Release notes from CloudCompare" title="Release notes from CloudCompare" type="rss" xmlUrl="cloudcompare.xml" htmlUrl="https://github.com/CloudCompare/CloudCompare/releases" category="materiel" />
+    <outline text="LiDAR News" title="LiDAR News" type="rss" xmlUrl="https://lidarnews.com/feed/" htmlUrl="https://lidarnews.com/" category="drone" />
+    <outline text="Geospatial World" title="Geospatial World" type="rss" xmlUrl="https://www.geospatialworld.net/feed/" htmlUrl="https://www.geospatialworld.net/" category="gnss" />
+    <outline text="News - GIM International" title="News - GIM International" type="rss" xmlUrl="https://www.gim-international.com/content/rss/news" htmlUrl="https://www.gim-international.com/content/rss/news" category="geodesie" />
+    <outline text="GPS World" title="GPS World" type="rss" xmlUrl="https://www.gpsworld.com/feed/" htmlUrl="https://gpsworld.com/" category="gnss" />
+    <outline text="arcOrama" title="arcOrama" type="rss" xmlUrl="https://www.arcorama.fr/feeds/posts/default" htmlUrl="https://www.arcorama.fr/" category="carto" />
+    <outline text="QGIS.org blog" title="QGIS.org blog" type="rss" xmlUrl="https://blog.qgis.org/index.xml" htmlUrl="https://blog.qgis.org/" category="carto" />
+    <outline text="Epos-France" title="Epos-France" type="rss" xmlUrl="https://www.epos-france.fr/feed/" htmlUrl="https://www.epos-france.fr/" category="geodesie" />
+    <outline text="Cerema - Actualité" title="Cerema - Actualité" type="rss" xmlUrl="https://www.cerema.fr/rss/news/feed" htmlUrl="https://www.cerema.fr/fr" category="institution" />
+    <outline text="ESA France" title="ESA France" type="rss" xmlUrl="https://www.esa.int/rss/France.xml" htmlUrl="https://www.esa.int/ESA_in_your_country/France" category="gnss" />
+    <outline text="EASA Press Releases" title="EASA Press Releases" type="rss" xmlUrl="https://www.easa.europa.eu/newsroom-and-events/press-releases/feed.xml" htmlUrl="https://www.easa.europa.eu/newsroom-and-events/press-releases" category="drone" />
+    <outline text="NASA" title="NASA" type="rss" xmlUrl="https://www.nasa.gov/news-release/feed/" htmlUrl="https://www.nasa.gov/" category="gnss" />
+    <outline text="Collège de France" title="Collège de France" type="rss" xmlUrl="https://www.college-de-france.fr/fr/news.xml" htmlUrl="https://www.college-de-france.fr/" category="ia" topic="ia" />
+    <outline text="Ministère de la Transition écologique" title="Ministère de la Transition écologique" type="rss" xmlUrl="https://www.ecologie.gouv.fr/rss-actualites.xml" htmlUrl="https://www.ecologie.gouv.fr/" category="dd" />
+    <outline text="Flux RSS des actualités IGN" title="Flux RSS des actualités IGN" type="rss" xmlUrl="https://www.ign.fr/actualites/rss.xml" htmlUrl="https://www.ign.fr/" category="institution" />
+    <outline text="CNIG - Actualités" title="CNIG - Actualités" type="rss" xmlUrl="https://cnig.gouv.fr/spip.php?page=backend&amp;id_rubrique=1" htmlUrl="https://cnig.gouv.fr/" category="institution" />
+    <outline text="IGN Kiosque" title="IGN Kiosque" type="rss" xmlUrl="ign_kiosque.xml" htmlUrl="https://www.ign.fr/institut/kiosque" category="geodesie" />
+    <outline text="Afigeo" title="Afigeo" type="rss" xmlUrl="https://www.afigeo.asso.fr/feed/" htmlUrl="https://www.afigeo.asso.fr/actualites/" category="carto" />
+    <outline text="Leica Geosystems" title="Leica Geosystems" type="rss" xmlUrl="leica_geosystems.xml" htmlUrl="https://leica-geosystems.com/fr-fr/about-us/news-room/news-overview" category="materiel" />
+    <outline text="Trimble Geospatial" title="Trimble Geospatial" type="rss" xmlUrl="trimble_geospatial.xml" htmlUrl="https://geospatial.trimble.com/blog/geospatial/en-US" category="materiel" />
+    <outline text="Topcon Positioning" title="Topcon Positioning" type="rss" xmlUrl="topcon_positioning.xml" htmlUrl="https://www.topconpositioning.com/solutions/infrastructure/surveying?product=&amp;_page=1" category="materiel" />
+    <outline text="Réseau Orphéon" title="Réseau Orphéon" type="rss" xmlUrl="https://reseau-orpheon.fr/feed/" htmlUrl="https://reseau-orpheon.fr/News/" category="gnss" />
+    <outline text="Réseau Teria" title="Réseau Teria" type="rss" xmlUrl="https://www.reseau-teria.com/feed/" htmlUrl="https://www.reseau-teria.com/" category="gnss" />
+    <outline text="Expertises Territoires" title="Expertises Territoires" type="rss" xmlUrl="expertises_territoires.xml" htmlUrl="https://www.expertises-territoires.fr/" category="institution" />
+    <outline text="PréventionBTP" title="PréventionBTP" type="rss" xmlUrl="preventionbtp.xml" htmlUrl="https://www.preventionbtp.fr/actualites" category="institution" />
+    <outline text="Ordre des Géomètres-Experts" title="Ordre des Géomètres-Experts" type="rss" xmlUrl="https://www.geometre-expert.fr/feed/" htmlUrl="https://www.geometre-expert.fr/actus-infos/" category="institution" />
+    <outline text="Techniques de l'Ingénieur" title="Techniques de l'Ingénieur" type="rss" xmlUrl="techniques_de_l_ingénieur.xml" htmlUrl="https://www.techniques-ingenieur.fr/actualite/" category="materiel" />
+    <outline text="Helicomicro" title="Helicomicro" type="rss" xmlUrl="https://www.helicomicro.com/feed/" htmlUrl="https://www.helicomicro.com/news/" category="drone" />
+    <outline text="Observatoire national DT DICT" title="Observatoire national DT DICT" type="rss" xmlUrl="https://rss.app/feeds/Qp0A1WnjbPQ8YJJk.xml" htmlUrl="https://www.observatoire-national-dt-dict.fr/actualites/" category="materiel" />
+    <outline text="OpenStreetMap" title="OpenStreetMap" type="rss" xmlUrl="https://www.openstreetmap.fr/feed/" htmlUrl="https://www.openstreetmap.fr/actualites/" category="carto" />
+    <outline text="INRAP" title="INRAP" type="rss" xmlUrl="https://www.inrap.fr/rss.xml" htmlUrl="https://www.inrap.fr/actualites/recherche" category="archeo" />
+    <outline text="International Association of Geodesy" title="International Association of Geodesy" category="geodesie" type="rss" htmlUrl="https://geodesy.science/news/" xmlUrl="https://geodesy.science/feed/" />
+    <outline text="EAASI" title="EAASI" category="drone" type="rss" htmlUrl="https://www.eaasi.eu/" xmlUrl="https://www.eaasi.eu/blog-feed.xml" />
+    <outline text="GEODES – CNES" title="GEODES – CNES" category="gnss" type="rss" htmlUrl="https://geodes.cnes.fr/actualites/" xmlUrl="https://geodes.cnes.fr/feed/" />
+    <outline text="Mappemonde" title="Mappemonde" category="carto" type="rss" htmlUrl="https://journals.openedition.org/mappemonde/" xmlUrl="https://journals.openedition.org/mappemonde/backend?format=rssnumeros" />
+    <outline text="Géodésie IGN" title="Géodésie IGN" category="geodesie" type="rss" htmlUrl="https://geodesie.ign.fr/actualites" xmlUrl="https://geodesie.ign.fr/actualites/rss.xml" />
+    <outline text="AirOps UAS" title="AirOps UAS" category="drone" type="rss" htmlUrl="https://www.airops-uas.fr/" xmlUrl="https://www.airops-uas.fr/blog-feed.xml" />
+    <outline text="Planetary Research" title="Planetary Research" category="gnss" type="rss" htmlUrl="https://planetary-research.org/" xmlUrl="https://planetary-research.org/gateway/plugin/WebFeedGatewayPlugin/atom" />
+    <outline text="GeoConnexion" title="GeoConnexion" category="gnss" type="rss" htmlUrl="https://www.geoconnexion.com/" xmlUrl="https://www.geoconnexion.com/news/feed.rss" />
   </body>
 </opml>

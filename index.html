@@ -119,11 +119,12 @@ ARCHITECTURE DASHBOARD DOUBLE COLONNE FIXE (SPLIT-SCREEN WORKSPACE)
                 overflow-y: auto;
             }
             /* Enveloppes thématiques de mise en relief des 9 catégories métiers */
+            #categories-filter-box { display: grid; gap: 10px; }
             .category-group {
                 display: flex;
                 flex-direction: column;
-                gap: 10px;
-                padding: 14px;
+                gap: 3px;
+                padding: 12px;
                 background-color: var(--theme-header-bg);
                 border: 1px solid var(--border-light);
                 border-radius: var(--radius-md);
@@ -192,18 +193,13 @@ ARCHITECTURE DASHBOARD DOUBLE COLONNE FIXE (SPLIT-SCREEN WORKSPACE)
                 flex-wrap: wrap;
             }
             /* ==========================================================================
-GRILLE DE DÉFILEMENT INFINI (TIMELINE GRID)
-L'ascenseur vertical est strictement confiné au sein de ce composant.
+Liste des actualités
 ========================================================================== */
             .timeline-grid {
-                flex-grow: 1;
-                overflow-y: auto; /* RENDU CRITIQUE : Zone d'activation de la scrollbar */
-                display: grid;
-                grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-                gap: 25px;
-                padding: 30px;
-                box-sizing: border-box;
-                background-color: var(--bg-main);
+                flex: 1;
+                overflow-y: auto;
+                padding: 0 clamp(16px,4vw,70px);
+                background: var(--card-bg);
             }
             /* ==========================================================================
 COMPOSANTS GRAPHONOMIQUES INTERNES
@@ -246,83 +242,27 @@ COMPOSANTS GRAPHONOMIQUES INTERNES
                 color: var(--text-muted);
                 font-weight: bold;
             }
-            /* Fiches d'actualités (Cards) : Rendu à hauteur adaptative fluide */
             .article-card {
-                background: var(--card-bg);
-                border: 1px solid var(--border-light);
-                border-radius: var(--radius-md);
-                overflow: hidden;
+                margin: auto;
+                max-width: 930px;
+                border-bottom: 1px solid var(--border-light);
+                padding: 22px 0;
+                overflow-wrap: anywhere;
+            }
+            .meta, .card-evaluation-row {
                 display: flex;
-                flex-direction: column;
-                min-height: 360px; /* Sécurité structurelle anti-écrasement */
-                height: 100%;
-                box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.03);
-                transition:
-                    transform 0.2s ease,
-                    box-shadow 0.2s ease;
-                color: inherit;
-                text-decoration: none;
-            }
-            .article-card:hover {
-                transform: translateY(-3px);
-                box-shadow: 0 8px 12px -3px rgba(0, 0, 0, 0.08);
-            }
-            .card-image-wrapper {
-                width: 100%;
-                height: 140px;
-                background: var(--border-light);
-                position: relative;
-                flex-shrink: 0;
-            }
-            .card-image {
-                width: 100%;
-                height: 100%;
-                object-fit: cover;
-            }
-            .card-image-placeholder {
-                width: 100%;
-                height: 100%;
-                background: linear-gradient(135deg, #2c3e50 0%, #4a5568 100%);
-                display: flex;
+                gap: 5px 14px;
                 align-items: center;
-                justify-content: center;
-                color: rgba(255, 255, 255, 0.1);
+                flex-wrap: wrap;
+                font-size: .83rem;
             }
-            .card-image-placeholder svg {
-                width: 35px;
-                height: 35px;
-                fill: currentColor;
-            }
-            .card-content {
-                padding: 15px;
-                display: flex;
-                flex-direction: column;
-                flex-grow: 1;
-            }
-            .card-source {
-                font-size: 0.68rem;
-                text-transform: uppercase;
-                letter-spacing: 0.05em;
-                color: var(--accent-red);
-                font-weight: 700;
-                margin-bottom: 6px;
-            }
-            .card-title {
-                font-size: 0.92rem;
-                font-weight: 600;
-                line-height: 1.3;
-                margin: 0 0 8px 0;
-                color: var(--primary-dark);
-            }
-            .card-excerpt {
-                font-size: 0.8rem;
-                color: var(--text-muted);
-                margin: 0 0 12px 0;
-                display: -webkit-box;
-                -webkit-line-clamp: 3;
-                -webkit-box-orient: vertical;
-                overflow: hidden;
-            }
+            .card-source { color: var(--accent-red); font-weight: 650; }
+            .card-title { font-size: 1.17rem; margin: 6px 0; line-height: 1.32; }
+            .card-title a { color: inherit; text-decoration: none; }
+            .card-title a:hover { text-decoration: underline; }
+            .card-excerpt { font-size: .94rem; margin: 5px 0 10px; }
+            .card-excerpt[hidden] { display: none; }
+            .axis-status { display: block; margin: 0 0 6px; font-size: .8rem; }
             .translated-text {
                 border-left: 2px solid #3182ce;
                 padding-left: 6px;
@@ -333,30 +273,36 @@ COMPOSANTS GRAPHONOMIQUES INTERNES
                 padding-left: 6px;
                 display: block;
             }
-            .card-evaluation-row {
-                margin-top: auto;
-                border-top: 1px solid var(--border-light);
-                padding-top: 10px;
-                display: flex;
-                justify-content: space-between;
-                align-items: center;
-            }
-            .star-rating-box {
-                display: flex;
-                gap: 3px;
-            }
             .star-item {
-                font-size: 1rem;
+                font-size: 1.25rem;
                 cursor: pointer;
-                color: var(--star-color);
-            }
-            .star-item.active {
-                color: var(--star-active);
-            }
-            .card-date {
-                font-size: 0.65rem;
                 color: var(--text-muted);
-                margin-bottom: 4px;
+                background: transparent;
+                border: 0;
+                padding: 3px 5px;
+            }
+            .star-item.active { color: var(--star-active); }
+            .card-date { color: var(--text-muted); }
+            .filter-btn.en-erreur:not(.active) { color: var(--accent-red); }
+            .category-buttons-block .filter-btn { white-space: normal; overflow-wrap: anywhere; max-width: 100%; }
+            .content-area { min-width: 0; }
+            #toggle-axes { display: none; }
+            @media (max-width: 960px), (max-height: 530px) {
+                body { height: 100dvh; display: flex; flex-direction: column; }
+                header, .app-layout { position: static; height: auto; }
+                header { flex-wrap: wrap; gap: 6px; padding: 8px 12px; }
+                .header-actions, .date-filter-wrapper { flex-wrap: wrap; gap: 5px; }
+                .app-layout { flex: 1; flex-direction: column; }
+                .sidebar-panel { display: none; width: 100%; height: auto; flex: 1; padding: 12px; }
+                .app-layout.show-axes .sidebar-panel { display: flex; }
+                .app-layout.show-axes .content-area { display: none; }
+                #toggle-axes { display: inline-block; }
+                .content-control-bar { padding: 8px 12px; max-height: 43%; overflow: auto; }
+                .search-zone-wrapper { gap: 6px; }
+                select, .date-filter-wrapper, .search-wrapper { max-width: 100%; min-width: 0; }
+                .filter-btn { padding: 5px 7px; }
+                .article-card { padding: 14px 0; }
+                .star-item { padding: 6px 9px; }
             }
             .loader {
                 grid-column: 1 / -1;
@@ -424,10 +370,11 @@ COMPOSANTS GRAPHONOMIQUES INTERNES
     <body>
         <header id="main-header">
             <div>
-                <h1>Veille Technologique</h1>
+                <h1>Veille Topo</h1>
                 <small id="cache-status" style="color: var(--text-muted)">Initialisation du système...</small>
             </div>
             <div class="header-actions">
+                <button id="toggle-axes" class="filter-btn" aria-expanded="false">9 axes</button>
                 <button class="filter-btn" id="btn-refresh-cache" title="Forcer la purge du cache local">
                     🔄 Actualiser
                 </button>
@@ -450,7 +397,7 @@ COMPOSANTS GRAPHONOMIQUES INTERNES
 
         <div class="app-layout">
             <aside class="sidebar-panel">
-                <button class="filter-btn clear-all active" id="btn-master-clear">🗂️ Tout afficher (Reset)</button>
+                <button class="filter-btn clear-all active" id="btn-master-clear">🗂️ Tout afficher</button>
                 <div id="categories-filter-box"></div>
             </aside>
             <section class="content-area">
@@ -461,7 +408,7 @@ COMPOSANTS GRAPHONOMIQUES INTERNES
                                 type="text"
                                 id="search-bar"
                                 class="search-input"
-                                placeholder="Filtrer en temps réel par mot-clé, logiciel, capteur..."
+                                placeholder="Rechercher dans les articles"
                             />
                         </div>
                         <div class="date-filter-wrapper">
@@ -520,11 +467,9 @@ COMPOSANTS GRAPHONOMIQUES INTERNES
                     </p>
                     <h3>Opération 1 : Déclaration du flux (feeds.opml)</h3>
                     <pre>
-&lt;outline text="Nom Source" title="Nom Source" type="rss" xmlUrl="URL_DU_FLUX" htmlUrl="URL_SITE"/&gt;</pre
+&lt;outline text="Nom Source" title="Nom Source" type="rss" category="carto" xmlUrl="URL_DU_FLUX" htmlUrl="URL_SITE"/&gt;</pre
                     >
-                    <h3>Opération 2 : Classification Métier Révisée (index.html)</h3>
-                    <pre>"nom exact de la source en minuscules": "code_categorie",</pre>
-                    <p>Codes des 9 axes géomatiques réglementaires :</p>
+                    <p>Indiquez le code de l’axe dans category, puis relancez la collecte avec scraper.py.</p>
                     <ul>
                         <li><code>"carto"</code> : Cartographie – SIG – Toponymie</li>
                         <li><code>"institution"</code> : Institutionnel – Associations</li>
@@ -533,7 +478,7 @@ COMPOSANTS GRAPHONOMIQUES INTERNES
                         <li><code>"geodesie"</code> : Géodésie – Topographie</li>
                         <li><code>"drone"</code> : Drone – Systèmes aéroportés</li>
                         <li><code>"archeo"</code> : Archéologie – Patrimoine</li>
-                        <li><code>"dd"</code> : Développement Durable</li>
+                        <li><code>"dd"</code> : Développement durable</li>
                         <li><code>"ia"</code> : Intelligence artificielle</li>
                     </ul>
                 </div>
@@ -622,7 +567,7 @@ MODALE : ASSISTANT D'AJOUT DE FLUX RSS
                             <option value="geodesie">Géodésie – Topographie</option>
                             <option value="drone">Drone – Systèmes aéroportés</option>
                             <option value="archeo">Archéologie – Patrimoine</option>
-                            <option value="dd">Développement Durable</option>
+                            <option value="dd">Développement durable</option>
                             <option value="ia">Intelligence artificielle</option>
                         </select>
                     </div>
@@ -696,7 +641,7 @@ MODALE : ASSISTANT D'AJOUT DE FLUX RSS
                                     letter-spacing: 0.05em;
                                     color: var(--accent-red);
                                 "
-                                >② Ligne pour index.html</label
+                                >② Commande de collecte</label
                             >
                             <div style="position: relative">
                                 <pre
@@ -740,11 +685,7 @@ MODALE : ASSISTANT D'AJOUT DE FLUX RSS
                             "
                         >
                             <strong>Rappel de la procédure :</strong><br />
-                            ① Ouvrir <code>feeds.opml</code> sur GitHub (branche <code>dev-scraping</code>) → coller la
-                            ligne ① avant la balise <code>&lt;/opml&gt;</code><br />
-                            ② Ouvrir <code>index.html</code> → chercher <code>DICTIONNAIRE_CATEGORIES</code> → coller la
-                            ligne ② dans le bloc de la catégorie concernée vers ligne 755<br />
-                            ③ Commiter les deux fichiers → vérifier dans <strong>Actions</strong>
+                            Insérer la ligne dans le corps de feeds.opml avant &lt;/body&gt;, puis relancer scraper.py.
                         </div>
                     </div>
                 </div>
@@ -752,84 +693,53 @@ MODALE : ASSISTANT D'AJOUT DE FLUX RSS
         </div>
 
         <script>
-            const DICTIONNAIRE_CATEGORIES = {
-                "qgis.org blog": "carto",
-                arcorama: "carto",
-                afigeo: "carto",
-
-                "ordre des géomètres-experts": "institution",
-                "flux rss des actualités": "institution",
-                "conseil national de l'information géolocalisée - actualités": "institution",
-                "expertises territoires": "institution",
-                "cerema - actualité": "institution",
-                "press releases": "institution",
-                "ministère du partenariat avec les territoires et de la décentralisation ministère de la transition écologique, de l'énergie, du climat et de la prévention des risques ministère du logement et de la ré":
-                    "institution",
-                préventionbtp: "institution",
-                "openstreetmap": "institution",
-                "inrap": "institution",
-
-                "leica geosystems": "materiel",
-                "trimble geospatial": "materiel",
-                "topcon positioning": "materiel",
-                "techniques de l'ingénieur": "materiel",
-                "release notes from cloudcompare": "materiel",
-                "observatoire national dt dict": "materiel",
-
-                "réseau orphéon": "gnss",
-                "réseau teria": "gnss",
-                copernicus: "gnss",
-                "esa france": "gnss",
-                nasa: "gnss",
-                "euspa pressroom": "gnss",
-                "eu agency for the space programme - linking space to user needs": "gnss",
-                "gps world": "gnss",
-                "geospatial world": "gnss",
-                news: "gnss",
-
-                "ign kiosque": "geodesie",
-                infoterre: "geodesie",
-                "epos-france": "geodesie",
-                "institut de physique du globe de paris": "geodesie",
-
-                dronelife: "drone",
-                "release notes from webodm": "drone",
-                "lidar news": "drone",
-                helicomicro: "drone",
-
-                inrap: "archeo",
-
-                "theia land": "dd",
-                theia: "dd",
-
-                '"collège de france" - google actualités': "ia",
-            };
-
             const NOMS_CATEGORIES = {
                 carto: "Cartographie – SIG – Toponymie",
                 institution: "Institutionnel – Associations",
                 materiel: "Matériels – Logiciels – Sociétés",
-                gnss: "GNSS – Spatial – Obs. aérienne",
+                gnss: "GNSS – Spatial – Observation aérienne",
                 geodesie: "Géodésie – Topographie",
                 drone: "Drone – Systèmes aéroportés",
                 archeo: "Archéologie – Patrimoine",
-                dd: "Développement Durable",
+                dd: "Développement durable",
                 ia: "Intelligence artificielle",
             };
 
-            const CACHE_KEY_DATA = "veille_topo_data_v2";
-            const CACHE_KEY_TIME = "veille_topo_timestamp_v2";
+            const CACHE_KEY_DATA = "veille_topo_data_v3";
+            const CACHE_KEY_TIME = "veille_topo_timestamp_v3";
             const DUREE_CACHE = 3600000;
             let baseArticlesGlobal = [];
-            let listeSourcesUniques = new Set();
+            let flux = [];
             let sourcesActives = new Set();
             let termeRechercheGlobal = "";
             let filtreDateSeuilGlobal = 0;
-            let estModeSnapshot = true;
-            let articlesVisiblesLimite = 12;
+
+            let apercu = true;
+            let articlesVisiblesLimite = 24;
+            function debutListe() {
+                apercu = false;
+                articlesVisiblesLimite = 24;
+                document.getElementById("timeline-container").scrollTop = 0;
+            }
+
+            function selectionApercu(articles) {
+                if (!apercu) return articles;
+                const vus = new Set();
+                return articles.filter(a => {
+                    if (vus.has(a.axe)) return false;
+                    vus.add(a.axe);
+                    return true;
+                });
+            }
             let totalArticlesFiltrésActuels = 0;
 
             document.addEventListener("DOMContentLoaded", () => {
+                const toggle = document.getElementById("toggle-axes");
+                toggle.onclick = () => {
+                    const open = document.querySelector(".app-layout").classList.toggle("show-axes");
+                    toggle.setAttribute("aria-expanded",open);
+                    toggle.textContent = open ? "Voir les articles" : "9 axes";
+                };
                 configurerCommutateurTheme();
                 configurerBarreRecherche();
                 configurerFiltresTemporels();
@@ -854,8 +764,7 @@ MODALE : ASSISTANT D'AJOUT DE FLUX RSS
             function configurerBarreRecherche() {
                 document.getElementById("search-bar").addEventListener("input", (e) => {
                     termeRechercheGlobal = e.target.value.toLowerCase().trim();
-                    estModeSnapshot = false;
-                    articlesVisiblesLimite = 24; // Initialisation sécurisée à 24 pour remplir le plan de vue
+                    debutListe();
                     genererRenduInterface();
                 });
             }
@@ -867,8 +776,7 @@ MODALE : ASSISTANT D'AJOUT DE FLUX RSS
                     const choix = e.target.value;
                     const instantMaintenant = Date.now();
                     inputCalendar.style.display = choix === "custom" ? "inline-block" : "none";
-                    estModeSnapshot = false;
-                    articlesVisiblesLimite = 24;
+                    debutListe();
                     switch (choix) {
                         case "all":
                             filtreDateSeuilGlobal = 0;
@@ -894,13 +802,12 @@ MODALE : ASSISTANT D'AJOUT DE FLUX RSS
                 inputCalendar.addEventListener("input", evaluerCalendrierManuel);
                 function evaluerCalendrierManuel() {
                     if (inputCalendar.value) {
-                        const dateSelectionnee = new Date(inputCalendar.value);
+                        const dateSelectionnee = new Date(inputCalendar.value + 'T00:00:00');
                         filtreDateSeuilGlobal = dateSelectionnee.getTime();
                     } else {
                         filtreDateSeuilGlobal = 0;
                     }
-                    estModeSnapshot = false;
-                    articlesVisiblesLimite = 24;
+                    debutListe();
                     genererRenduInterface();
                 }
             }
@@ -935,11 +842,11 @@ MODALE : ASSISTANT D'AJOUT DE FLUX RSS
             }
 
             function configurerCapteurDefilementInfini() {
-                const conteneurMosaïque = document.getElementById("timeline-container");
-                conteneurMosaïque.addEventListener("scroll", () => {
-                    if (estModeSnapshot) return;
-                    const positionBasseActuelle = conteneurMosaïque.scrollTop + conteneurMosaïque.clientHeight;
-                    const seuilDeclenchement = conteneurMosaïque.scrollHeight - 200; // Déclenchement anticipé à 200px du bas
+                const liste = document.getElementById("timeline-container");
+                liste.addEventListener("scroll", () => {
+
+                    const positionBasseActuelle = liste.scrollTop + liste.clientHeight;
+                    const seuilDeclenchement = liste.scrollHeight - 200; // Déclenchement anticipé à 200px du bas
                     if (positionBasseActuelle >= seuilDeclenchement) {
                         if (articlesVisiblesLimite < totalArticlesFiltrésActuels) {
                             articlesVisiblesLimite += 12; // Injection incrémentielle saine de 12 fiches supplémentaires
@@ -949,155 +856,89 @@ MODALE : ASSISTANT D'AJOUT DE FLUX RSS
                 });
             }
 
+
+            function cleNote(url) {
+                // Les clés historiques encodent directement les caractères Latin-1.
+                let code;
+                try { code = btoa(url); }
+                catch { code = btoa(encodeURI(url)); }
+                return "note_art_" + code.replace(/=/g, "");
+            }
+
             async function gererCycleDeVieDonnees() {
-                const cacheTimestamp = localStorage.getItem(CACHE_KEY_TIME);
-                const cacheDonnees = localStorage.getItem(CACHE_KEY_DATA);
-                const instantPresent = Date.now();
-                if (cacheTimestamp && cacheDonnees && instantPresent - cacheTimestamp < DUREE_CACHE) {
-                    baseArticlesGlobal = JSON.parse(cacheDonnees);
-                    baseArticlesGlobal.forEach((art) => listeSourcesUniques.add(art.titreSource));
-                    const mins = Math.round((DUREE_CACHE - (instantPresent - cacheTimestamp)) / 60000);
-                    document.getElementById("cache-status").textContent = `Données en mémoire (MàJ dans ${mins} min)`;
-                    genererStructureBoutonsCategories();
-                    genererRenduInterface();
-                } else {
-                    document.getElementById("cache-status").textContent = `Synchronisation réseau...`;
-                    await initialiserCollecteReseau();
-                }
-            }
-
-            async function initialiserCollecteReseau() {
+                const statut = document.getElementById("cache-status");
+                genererStructureBoutonsCategories();
+                let data;
                 try {
-                    const reponse = await fetch("feeds.opml");
-                    if (!reponse.ok) throw new Error("Fichier 'feeds.opml' introuvable.");
-                    const chaineDonnees = await reponse.text();
-                    const parseur = new DOMParser();
-                    const documentXML = parseur.parseFromString(chaineDonnees, "text/xml");
-                    const elementsOutline = documentXML.querySelectorAll("outline[xmlUrl]");
-                    const promessesCollecte = Array.from(elementsOutline).map((outline) => {
-                        const titreSource = outline.getAttribute("title") || outline.getAttribute("text") || "Source";
-                        const urlFlux = outline.getAttribute("xmlUrl");
-                        return collecterDonneesFlux(titreSource, urlFlux);
-                    });
-                    await Promise.all(promessesCollecte);
-                    baseArticlesGlobal.sort((a, b) => b.dateTimestamp - a.dateTimestamp);
-                    try {
-                        localStorage.setItem(CACHE_KEY_DATA, JSON.stringify(baseArticlesGlobal));
-                        localStorage.setItem(CACHE_KEY_TIME, Date.now().toString());
-                        document.getElementById("cache-status").textContent = `Flux synchronisés.`;
-                    } catch (e) {}
-                    genererStructureBoutonsCategories();
-                    genererRenduInterface();
-                } catch (erreur) {
-                    document.getElementById("timeline-container").innerHTML =
-                        `<div class="loader" style="color:#c53030;">Erreur : ${erreur.message}</div>`;
-                }
-            }
-
-            async function collecterDonneesFlux(titreSource, urlFlux) {
-                const estUrlDistant = urlFlux.startsWith("http://") || urlFlux.startsWith("https://");
-                const urlCibleFinale = estUrlDistant ? `https://corsproxy.io/?${encodeURIComponent(urlFlux)}` : urlFlux;
-                try {
-                    const reponse = await fetch(urlCibleFinale);
-                    if (!reponse.ok) return;
-                    const texteBrut = await reponse.text();
-                    const parseur = new DOMParser();
-                    const xmlDoc = parseur.parseFromString(texteBrut, "text/xml");
-                    const estAtom = xmlDoc.querySelector("entry") !== null;
-                    const balisesArticles = estAtom
-                        ? xmlDoc.querySelectorAll("entry")
-                        : xmlDoc.querySelectorAll("item");
-                    if (balisesArticles.length > 0) {
-                        listeSourcesUniques.add(titreSource);
+                    const cache = localStorage.getItem(CACHE_KEY_DATA);
+                    if (cache && Date.now() - Number(localStorage.getItem(CACHE_KEY_TIME)) < DUREE_CACHE) {
+                        try { data = JSON.parse(cache); } catch {}
                     }
-                    Array.from(balisesArticles).forEach((article) => {
-                        const titreArticle = article.querySelector("title")?.textContent || "Sans titre";
-                        let lienArticle = estAtom
-                            ? article.querySelector("link")?.getAttribute("href")
-                            : article.querySelector("link")?.textContent;
-                        let chaineDate =
-                            article.querySelector("pubDate")?.textContent ||
-                            article.querySelector("updated")?.textContent ||
-                            article.querySelector("published")?.textContent ||
-                            article.querySelector("date")?.textContent ||
-                            "";
-                        if (!chaineDate) {
-                            const dcDate = article.getElementsByTagName("dc:date")[0];
-                            if (dcDate) chaineDate = dcDate.textContent;
+                    if (!data?.sources) {
+                        const response = await fetch("veille.json", {cache: "no-store"});
+                        if (!response.ok) throw Error(response.status);
+                        data = await response.json();
+                        try {
+                            localStorage.setItem(CACHE_KEY_DATA, JSON.stringify(data));
+                            localStorage.setItem(CACHE_KEY_TIME, Date.now());
+                        } catch {}
+                    }
+                    flux = data.sources;
+                    const liens = new Set();
+                    for (const source of flux) {
+                        for (const item of source.items) {
+                            if (!/^https?:\/\//i.test(item.lien) || liens.has(item.lien)) continue;
+                            liens.add(item.lien);
+                            const date = new Date(item.publication);
+                            const valide = Number.isFinite(date.getTime()) && !!item.publication;
+                            baseArticlesGlobal.push({...item, titreSource:source.name, axe:source.axis,
+                                archive:source.error && source.collected,
+                                dateTimestamp:valide ? date.getTime() : 0,
+                                dateAffichee:valide ? "Publié le " + date.toLocaleDateString("fr-FR", {
+                                    dateStyle:"medium", timeZone:item.publication.length === 10 ? "UTC" : "Europe/Paris"
+                                }) : "Date de publication non renseignée"});
                         }
-                        const dateObjet = chaineDate ? new Date(chaineDate.trim()) : new Date(0);
-                        const dateEstValide = !isNaN(dateObjet.getTime()) && dateObjet.getTime() !== 0;
-                        let descriptionBrute =
-                            article.querySelector("description")?.textContent ||
-                            article.querySelector("summary")?.textContent ||
-                            "";
-                        const fauxDiv = document.createElement("div");
-                        fauxDiv.innerHTML = descriptionBrute;
-                        const extraitTexte = fauxDiv.textContent || fauxDiv.innerText || "";
-                        let urlImage = null;
-                        const enclosure = article.querySelector("enclosure[type^='image']");
-                        if (enclosure) urlImage = enclosure.getAttribute("url");
-                        if (!urlImage) {
-                            const correspondence = descriptionBrute.match(/<img[^>]+src="([^">]+)"/i);
-                            if (correspondence && correspondence[1]) urlImage = correspondence[1];
-                        }
-                        baseArticlesGlobal.push({
-                            titreSource: titreSource,
-                            titreArticle: titreArticle.trim(),
-                            lien: lienArticle ? lienArticle.trim() : "#",
-                            extrait: extraitTexte.trim(),
-                            dateTimestamp: dateEstValide ? dateObjet.getTime() : 0,
-                            dateAffichee: dateEstValide
-                                ? dateObjet.toLocaleDateString("fr-FR", {
-                                      day: "numeric",
-                                      month: "short",
-                                      year: "numeric",
-                                  })
-                                : "Date inconnue",
-                            urlImage: urlImage,
-                        });
-                    });
-                } catch (e) {}
+                    }
+                    baseArticlesGlobal.sort((a,b) => b.dateTimestamp-a.dateTimestamp);
+                    statut.textContent = "Collecte du " + new Date(data.checked).toLocaleString("fr-FR")
+                        + " · " + flux.filter(f => f.error).length + " flux en erreur";
+                    genererStructureBoutonsCategories();
+                    genererRenduInterface();
+                } catch {
+                    statut.textContent = "Collecte inaccessible";
+                    document.getElementById("timeline-container").textContent = "Impossible de charger veille.json. Réessayez avec Actualiser.";
+                    document.querySelectorAll(".axis-status").forEach(el => el.textContent = "État inconnu");
+                }
             }
 
             function genererStructureBoutonsCategories() {
                 const boitePrincipale = document.getElementById("categories-filter-box");
-                boitePrincipale.innerHTML = "";
-                let distribution = {
-                    carto: [],
-                    institution: [],
-                    materiel: [],
-                    gnss: [],
-                    geodesie: [],
-                    drone: [],
-                    archeo: [],
-                    dd: [],
-                    ia: [],
-                    autres: [],
-                };
-                listeSourcesUniques.forEach((source) => {
-                    const sourceCle = source.toLowerCase().replace(/\s+/g, " ").trim();
-                    const codeCat = DICTIONNAIRE_CATEGORIES[sourceCle] || "autres";
-                    distribution[codeCat].push(source);
-                });
-                for (const [idCategorie, tableauSources] of Object.entries(distribution)) {
-                    if (tableauSources.length === 0 || idCategorie === "autres") continue;
+                boitePrincipale.replaceChildren();
+                for (const idCategorie of Object.keys(NOMS_CATEGORIES)) {
+                    const groupe = flux.filter(f => f.axis === idCategorie);
                     const conteneurGroupe = document.createElement("div");
                     conteneurGroupe.className = "category-group";
                     const titreLabel = document.createElement("h3");
                     titreLabel.className = "category-label";
                     titreLabel.textContent = NOMS_CATEGORIES[idCategorie];
-                    conteneurGroupe.appendChild(titreLabel);
+                    const etat = document.createElement("small");
+                    etat.className = "axis-status";
+                    etat.dataset.axis = idCategorie;
+                    etat.textContent = "Chargement…";
+                    conteneurGroupe.append(titreLabel, etat);
                     const conteneurBoutons = document.createElement("div");
                     conteneurBoutons.className = "category-buttons-block";
-                    tableauSources.sort().forEach((source) => {
+                    groupe.sort((a,b) => a.name.localeCompare(b.name,"fr")).forEach((f) => {
+                        const source = f.name;
                         const bouton = document.createElement("button");
                         bouton.className = "filter-btn";
-                        bouton.textContent = source;
+                        bouton.textContent = source + (f.error ? " · ⚠ " + f.error : !f.items.length ? " · Aucune actualité" : "");
+                        bouton.title = f.collected ? "Dernière collecte réussie le " + new Date(f.collected).toLocaleString("fr-FR") : "Collecte non aboutie";
+                        bouton.classList.toggle("en-erreur", !!f.error);
+                        bouton.classList.toggle("active", sourcesActives.has(source));
                         bouton.addEventListener("click", () => {
                             document.getElementById("btn-master-clear").classList.remove("active");
-                            estModeSnapshot = false;
-                            articlesVisiblesLimite = 24;
+                            debutListe();
                             if (sourcesActives.has(source)) {
                                 sourcesActives.delete(source);
                                 bouton.classList.remove("active");
@@ -1115,20 +956,22 @@ MODALE : ASSISTANT D'AJOUT DE FLUX RSS
                     conteneurGroupe.appendChild(conteneurBoutons);
                     boitePrincipale.appendChild(conteneurGroupe);
                 }
-                document.getElementById("btn-master-clear").addEventListener("click", function () {
+                document.getElementById("btn-master-clear").onclick = function () {
                     sourcesActives.clear();
                     document
                         .querySelectorAll(".sidebar-panel .filter-btn")
                         .forEach((b) => b.classList.remove("active"));
                     this.classList.add("active");
                     /* LE CAPTEUR D'AMORÇAGE SÉCURISÉ INITIALISE LE FLUX À 24 ARTICLES */
-                    estModeSnapshot = false;
-                    articlesVisiblesLimite = 24;
+                    debutListe();
                     termeRechercheGlobal = "";
                     document.getElementById("search-bar").value = "";
+                    filtreDateSeuilGlobal = 0;
+                    document.getElementById("select-date-range").value = "all";
+                    document.getElementById("input-custom-date").style.display = "none";
                     genererRenduInterface();
                     document.getElementById("timeline-container").scrollTop = 0;
-                });
+                };
             }
 
             function executerCopieEnMasse() {
@@ -1139,22 +982,11 @@ MODALE : ASSISTANT D'AJOUT DE FLUX RSS
                         art.titreArticle.toLowerCase().includes(termeRechercheGlobal) ||
                         art.extrait.toLowerCase().includes(termeRechercheGlobal);
                     const passeFiltreDate = filtreDateSeuilGlobal === 0 || art.dateTimestamp >= filtreDateSeuilGlobal;
-                    const noteCleStorage = `note_art_${btoa(art.lien).replace(/=/g, "")}`;
+                    const noteCleStorage = cleNote(art.lien);
                     const noteActuelle = parseInt(localStorage.getItem(noteCleStorage)) || 0;
                     return passeFiltreSource && passeFiltreTexte && passeFiltreDate && noteActuelle > 0;
                 });
-                if (estModeSnapshot) {
-                    const categoriesVuExport = new Set();
-                    articlesEtoilesVisibles = articlesEtoilesVisibles.filter((art) => {
-                        const sourceCle = art.titreSource.toLowerCase().replace(/\s+/g, " ").trim();
-                        const codeCat = DICTIONNAIRE_CATEGORIES[sourceCle] || "autres";
-                        if (codeCat !== "autres" && !categoriesVuExport.has(codeCat)) {
-                            categoriesVuExport.add(codeCat);
-                            return true;
-                        }
-                        return false;
-                    });
-                }
+                articlesEtoilesVisibles = selectionApercu(articlesEtoilesVisibles);
                 const boutonCopie = document.getElementById("btn-copy-all");
                 if (articlesEtoilesVisibles.length === 0) {
                     const texteOriginal = boutonCopie.textContent;
@@ -1165,7 +997,7 @@ MODALE : ASSISTANT D'AJOUT DE FLUX RSS
                 let blocSyntheseTextuel =
                     "==================================================\n SELECTION DE VEILLE TECHNOLOGIQUE ÉVALUÉE\n==================================================\n\n";
                 articlesEtoilesVisibles.forEach((art, idx) => {
-                    const noteCleStorage = `note_art_${btoa(art.lien).replace(/=/g, "")}`;
+                    const noteCleStorage = cleNote(art.lien);
                     const noteActuelle = parseInt(localStorage.getItem(noteCleStorage)) || 0;
                     const notationEtoiles = "★".repeat(noteActuelle) + "☆".repeat(4 - noteActuelle);
                     blocSyntheseTextuel += `${idx + 1}. [${art.titreSource}] ${art.titreArticle}\n Évaluation : ${notationEtoiles} (${noteActuelle}/4)\n Lien : ${art.lien}\n\n`;
@@ -1209,58 +1041,76 @@ MODALE : ASSISTANT D'AJOUT DE FLUX RSS
                     const passeFiltreDate = filtreDateSeuilGlobal === 0 || art.dateTimestamp >= filtreDateSeuilGlobal;
                     return passeFiltreSource && passeFiltreTexte && passeFiltreDate;
                 });
-                /* Étape 3 : Application des découpes de tableaux selon l'état structurel */
-                if (estModeSnapshot) {
-                    const categoriesVuRendu = new Set();
-                    articlesFiltres = articlesFiltres.filter((art) => {
-                        const sourceCle = art.titreSource.toLowerCase().replace(/\s+/g, " ").trim();
-                        const codeCat = DICTIONNAIRE_CATEGORIES[sourceCle] || "autres";
-                        if (codeCat !== "autres" && !categoriesVuRendu.has(codeCat)) {
-                            categoriesVuRendu.add(codeCat);
-                            return true;
-                        }
-                        return false;
-                    });
-                } else {
-                    totalArticlesFiltrésActuels = articlesFiltres.length;
-                    articlesFiltres = articlesFiltres.slice(0, articlesVisiblesLimite);
+
+                document.querySelectorAll(".axis-status").forEach(el => {
+                    const axe = el.dataset.axis;
+                    const count = articlesFiltres.filter(a => a.axe === axe).length;
+                    const errors = flux.filter(f => f.axis === axe && f.error).length;
+                    const total = baseArticlesGlobal.filter(a => a.axe === axe).length;
+                    let message = count + (count === 1 ? " article" : " articles");
+                    if (count !== total) message += " sur " + total;
+                    if (!total && !errors) message += " · Aucune actualité";
+                    if (errors) message += " · " + errors + " flux en erreur";
+                    el.textContent = message;
+                });
+                articlesFiltres = selectionApercu(articlesFiltres);
+                totalArticlesFiltrésActuels = articlesFiltres.length;
+                conteneurGrid.replaceChildren();
+                if (apercu) {
+                    const tout = document.createElement("button");
+                    tout.className = "filter-btn";
+                    tout.style.marginTop = "14px";
+                    tout.textContent = "Dernier article par axe · Afficher les " + baseArticlesGlobal.length + " articles";
+                    tout.onclick = () => document.getElementById("btn-master-clear").click();
+                    conteneurGrid.append(tout);
                 }
-                if (articlesFiltres.length === 0 && conteneurGrid.children.length === 0) {
-                    conteneurGrid.innerHTML = "<div class='loader'>Aucun article ne correspond aux critères.</div>";
+                if (!articlesFiltres.length) {
+                    const erreurs = flux.filter(f => f.error && (!sourcesActives.size || sourcesActives.has(f.name)));
+                    conteneurGrid.textContent = "Aucun article ne correspond aux critères." +
+                        (erreurs.length ? " Flux en erreur : " + erreurs.map(f => f.name).join(", ") : "");
                     return;
                 }
-                /* Étape 4 : Ré-injection saine des éléments au sein de la grille Grid */
-                conteneurGrid.innerHTML = "";
-                articlesFiltres.forEach((art) => {
-                    const elementCarte = document.createElement("div");
+                articlesFiltres.slice(0, articlesVisiblesLimite).forEach((art) => {
+                    const elementCarte = document.createElement("article");
                     elementCarte.className = "article-card";
                     const jetonAleatoire = Math.random().toString(36).substring(2, 11);
                     const idTitre = "t-" + jetonAleatoire;
                     const idExtrait = "e-" + jetonAleatoire;
-                    const noteCleStorage = `note_art_${btoa(art.lien).replace(/=/g, "")}`;
+                    const noteCleStorage = cleNote(art.lien);
                     const noteEnregistree = parseInt(localStorage.getItem(noteCleStorage)) || 0;
-                    let blocMediaHTML = `<div class="card-image-placeholder"><svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg></div>`;
-                    if (art.urlImage) {
-                        blocMediaHTML = `<img src="${art.urlImage}" class="card-image" alt="Illustration" loading="lazy">`;
-                    }
+
                     elementCarte.innerHTML = `
-<div class="card-image-wrapper">${blocMediaHTML}</div>
-<div class="card-content">
-<span class="card-source">${art.titreSource}</span>
-<h2 class="card-title"><a href="${art.lien}" target="_blank" id="${idTitre}" data-url-origin="${art.lien}" style="color:inherit; text-decoration:none;">${art.titreArticle}</a></h2>
-<p class="card-excerpt" id="${idExtrait}">${art.extrait ? art.extrait : "Consulter la ressource d'origine."}</p>
-<div class="card-date">Publié le ${art.dateAffichee}</div>
-<div class="card-evaluation-row">
-<div class="star-rating-box" data-url="${art.lien}">
-<span class="star-item ${noteEnregistree >= 1 ? "active" : ""}" data-value="1">★</span>
-<span class="star-item ${noteEnregistree >= 2 ? "active" : ""}" data-value="2">★</span>
-<span class="star-item ${noteEnregistree >= 3 ? "active" : ""}" data-value="3">★</span>
-<span class="star-item ${noteEnregistree >= 4 ? "active" : ""}" data-value="4">★</span>
-</div>
-<button class="action-icon-btn btn-copy-fiche" data-source="${art.titreSource}" data-url="${art.lien}">📋 Copier</button>
-</div>
-</div>
-`;
+                        <div class="meta"><span class="card-source"></span><strong></strong><span class="card-date"></span></div>
+                        <h2 class="card-title"><a target="_blank" rel="noopener noreferrer"></a></h2>
+                        <p class="card-excerpt"></p>
+                        <div class="card-evaluation-row">
+                            <div class="star-rating-box"></div>
+                            <button class="filter-btn btn-copy-fiche">📋 Copier</button>
+                        </div>`;
+                    elementCarte.querySelector(".card-source").textContent = NOMS_CATEGORIES[art.axe];
+                    elementCarte.querySelector("strong").textContent = art.titreSource;
+                    elementCarte.querySelector(".card-date").textContent = art.dateAffichee +
+                        (art.archive ? " · Dernière collecte réussie le " + new Date(art.archive).toLocaleDateString("fr-FR") : "");
+                    const lien = elementCarte.querySelector("a");
+                    lien.id = idTitre;
+                    lien.href = art.lien;
+                    lien.textContent = art.titreArticle;
+                    const extrait = elementCarte.querySelector("p");
+                    extrait.id = idExtrait;
+                    extrait.textContent = art.extrait;
+                    extrait.hidden = !art.extrait;
+                    const copier = elementCarte.querySelector(".btn-copy-fiche");
+                    copier.dataset.source = art.titreSource;
+                    copier.dataset.url = art.lien;
+                    for (let i=1; i<=4; i++) {
+                        const star = document.createElement("button");
+                        star.className = "star-item";
+                        star.classList.toggle("active", i <= noteEnregistree);
+                        star.dataset.value = i;
+                        star.setAttribute("aria-label", "Noter " + i + " sur 4");
+                        star.textContent = "★";
+                        elementCarte.querySelector(".star-rating-box").append(star);
+                    }
                     conteneurGrid.appendChild(elementCarte);
                     const boiteEtoiles = elementCarte.querySelector(".star-rating-box");
                     boiteEtoiles.querySelectorAll(".star-item").forEach((etoile) => {
@@ -1298,10 +1148,7 @@ MODALE : ASSISTANT D'AJOUT DE FLUX RSS
                         lancerTraductionAsynchrone(idExtrait, art.extrait, false);
                     }
                 });
-                // Étape 5 : Restauration de la position pour garantir la continuité du défilement infini
-                if (!estModeSnapshot) {
-                    conteneurGrid.scrollTop = memoireScroll;
-                }
+                conteneurGrid.scrollTop = memoireScroll;
             }
 
             async function lancerTraductionAsynchrone(idDOM, texteOriginal, estUnTitre) {
@@ -1320,7 +1167,9 @@ MODALE : ASSISTANT D'AJOUT DE FLUX RSS
                         const noeudCible = document.getElementById(idDOM);
                         if (noeudCible) {
                             const classeAppliquee = estUnTitre ? "translated-title" : "translated-text";
-                            noeudCible.innerHTML = `<span class="${classeAppliquee}" title="Traduit automatiquement">${texteTraduitUnifie} ✨</span>`;
+                            noeudCible.classList.add(classeAppliquee);
+                            noeudCible.title = "Traduit automatiquement";
+                            noeudCible.textContent = texteTraduitUnifie + " ✨";
                         }
                     }
                 } catch (e) {}
@@ -1353,8 +1202,12 @@ ASSISTANT D'AJOUT DE FLUX RSS
                         alert("Veuillez renseigner tous les champs obligatoires.");
                         return;
                     }
-                    const ligneOpml = `<outline text="${nom}" title="${nom}" type="rss" xmlUrl="${rss}" htmlUrl="${site}"/>`;
-                    const ligneIndex = `"${nom.toLowerCase()}": "${categorie}",`;
+                    const outline = document.implementation.createDocument(null,"outline").documentElement;
+                    for (const [k,v] of Object.entries({text:nom,title:nom,type:"rss",category:categorie,xmlUrl:rss,htmlUrl:site})) {
+                        outline.setAttribute(k,v);
+                    }
+                    const ligneOpml = new XMLSerializer().serializeToString(outline);
+                    const ligneIndex = "python scraper.py";
                     document.getElementById("sortie-opml").textContent = ligneOpml;
                     document.getElementById("sortie-index").textContent = ligneIndex;
                     document.getElementById("flux-resultat").style.display = "flex";
