@@ -5,6 +5,11 @@
     <link>https://www.techniques-ingenieur.fr/actualite/</link>
     <description>Techniques de l'Ingénieur</description>
     <item>
+      <title>Production nucléaire pour 2029 : les estimations d’EDF en dessous du cap fixé à 400 TWh par an</title>
+      <link>https://www.techniques-ingenieur.fr/actualite/articles/production-nucleaire-pour-2029-les-estimations-dedf-en-dessous-du-cap-fixe-a-400-twh-par-an-167422/</link>
+      <dc:date>2026-12-29</dc:date>
+    </item>
+    <item>
       <title>Les actualités à suivre : L’électricité tricolore au secours de la réindustrialisation, SpaceX, automobile Made In Europe, Stellantis</title>
       <link>https://www.techniques-ingenieur.fr/actualite/articles/les-actualites-a-suivre-lelectricite-tricolore-au-secours-de-la-reindustrialisation-spacex-automobile-made-in-europe-stellantis-167418/</link>
       <dc:date>2026-12-28</dc:date>
@@ -13,11 +18,6 @@
       <title>Grenoble : un micro-réseau pour l'expérimentation et la formation</title>
       <link>https://www.techniques-ingenieur.fr/actualite/articles/grenoble-un-micro-reseau-pour-lexperimentation-et-la-formation-167373/</link>
       <dc:date>2026-12-28</dc:date>
-    </item>
-    <item>
-      <title>France 2050 : le successeur de France 2030 est en préparation</title>
-      <link>https://www.techniques-ingenieur.fr/actualite/articles/france-2050-le-successeur-de-france-2030-est-en-preparation-167395/</link>
-      <dc:date>2026-12-24</dc:date>
     </item>
   </channel>
 </rss>
